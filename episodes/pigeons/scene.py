@@ -27,6 +27,7 @@ def SE(c, t, e): set_expr(c, F(t), e)
 def face_to(p, q): return math.atan2(q[0] - p[0], -(q[1] - p[1]))
 FAR = (400.0, 400.0, -80.0)
 ALLC = []
+FXT = []
 def reg(c): ALLC.append(c); return c
 def tp(c, t, p, rz, rx=0.0):
     r = c['root']; f = F(t)
@@ -49,9 +50,11 @@ def hold_pose(c, t, **kw):
     for n, v in kw.items(): fk(c[n], t, rot=v)
     interp('BEZIER')
 def hide_at(o, spans):
-    interp('CONSTANT'); key(o, 1, scale=(1, 1, 1) if any(a <= 0.001 for a, b in spans) else (0, 0, 0))
+    s0 = o.get('s0') or tuple(o.scale); o['s0'] = s0
+    if max(abs(x - 1) for x in s0) > 1e-3: FXT.extend((a_, min(b_, END)) for a_, b_ in spans)
+    interp('CONSTANT'); key(o, 1, scale=s0 if any(a <= 0.001 for a, b in spans) else (0, 0, 0))
     for a, b in spans:
-        if a > 0.001: fk(o, a, scale=(1, 1, 1))
+        if a > 0.001: fk(o, a, scale=s0)
         if b < END: fk(o, b, scale=(0, 0, 0))
     interp('BEZIER')
 def rire(c, t0, t1):
@@ -193,18 +196,18 @@ def eclat(name, loc, t, n=16, r=1.8, m=None):
     rnd = random.Random(hash(name) % 997)
     for k in range(n):
         a = rnd.uniform(0, 2 * PI); b = rnd.uniform(0.2, 1.3)
-        o = sphere(name, rnd.uniform(0.07, 0.13), loc, m or STARM, seg=8, ring=6)
+        rr = rnd.uniform(0.07, 0.13); o = sphere(name, rr, loc, m or STARM, seg=8, ring=6); FXT.append((t, t + 1.0))
         p1 = (loc[0] + r * math.cos(a) * math.cos(b), loc[1] + r * math.sin(a) * math.cos(b), loc[2] + r * math.sin(b) + 0.4)
-        interp('CONSTANT'); key(o, 1, scale=(0, 0, 0)); fk(o, t, scale=(1, 1, 1), loc=loc); interp('BEZIER')
+        interp('CONSTANT'); key(o, 1, scale=(0, 0, 0)); fk(o, t, scale=(rr,) * 3, loc=loc); interp('BEZIER')
         fk(o, t + 0.6, loc=p1); interp('CONSTANT'); fk(o, t + 0.65 + 0.3 * rnd.random(), scale=(0, 0, 0)); interp('BEZIER')
 PUFF = mat('fumee', (0.97, 0.97, 1.0), 0.9, (1, 1, 1), 0.4)
 def pouf(name, loc, t, r=1.0, m=None):
     rnd = random.Random(hash(name) % 991)
     for k in range(8):
         a = k * 2 * PI / 8
-        o = sphere(name, rnd.uniform(0.5, 0.8) * r, (loc[0] + math.cos(a) * 0.8 * r, loc[1] + rnd.uniform(-0.4, 0.4) * r, loc[2] + math.sin(a) * 0.6 * r), m or PUFF, seg=14, ring=8)
-        interp('CONSTANT'); key(o, 1, scale=(0, 0, 0)); interp('BEZIER'); fk(o, t, scale=(0.1,) * 3); fk(o, t + 0.25, scale=(1.2,) * 3)
-        fk(o, t + 0.6, scale=(0.3,) * 3); interp('CONSTANT'); fk(o, t + 0.62, scale=(0, 0, 0)); interp('BEZIER')
+        rr = rnd.uniform(0.5, 0.8) * r; FXT.append((t, t + 0.7)); o = sphere(name, rr, (loc[0] + math.cos(a) * 0.8 * r, loc[1] + rnd.uniform(-0.4, 0.4) * r, loc[2] + math.sin(a) * 0.6 * r), m or PUFF, seg=14, ring=8)
+        interp('CONSTANT'); key(o, 1, scale=(0, 0, 0)); interp('BEZIER'); fk(o, t, scale=(0.1 * rr,) * 3); fk(o, t + 0.25, scale=(1.2 * rr,) * 3)
+        fk(o, t + 0.6, scale=(0.3 * rr,) * 3); interp('CONSTANT'); fk(o, t + 0.62, scale=(0, 0, 0)); interp('BEZIER')
 PIGG = mat('pigeon', (0.62, 0.65, 0.72), 0.7); PIGD = mat('pigeond', (0.38, 0.42, 0.5), 0.7)
 PIGN = mat('pigeonc', (0.35, 0.65, 0.6), 0.4); BEAK = mat('bec', (1.0, 0.65, 0.2), 0.5)
 EYEW = mat('oeilb', (1, 1, 1), 0.3); EYEK = mat('oeiln', (0.02, 0.02, 0.02), 0.2)
@@ -629,4 +632,5 @@ sh('c33', TDEM, s(29), 24, (3.0, 30.0, 4.0), (-2.0, 26.0, 3.4), (2.7, 29.6, 4.0)
 QC = (6.0, 23.3, 3.6); QT = (-0.8, 23.8, 3.1)
 sh('c34', s(29), s(30), 26, QC, QT, (5.5, 23.3, 3.6))
 sh('c35', s(30), END, 26, (5.5, 23.3, 3.6), QT, (5.0, 23.3, 3.55), ease=True)
+json.dump(FXT, open(os.path.join(D, 'fxt.json'), 'w'))
 render(D, LASTF)

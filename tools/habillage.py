@@ -41,14 +41,17 @@ def ev(layer, t0, t1, style, txt): EV.append('Dialogue: %d,%s,%s,%s,,0,0,0,,%s' 
 groups = []; cur = []
 for k, w in enumerate(script):
     cur.append(k)
-    if len(n(w)) > 3 or re.search(r'[.,!?:;]$', w) or k == len(script) - 1: groups.append(cur); cur = []
+    nxt = script[k + 1] if k + 1 < len(script) else ''
+    long_ = len(' '.join(script[j] for j in cur + [k + 1])) > 13 if nxt else True
+    if len(n(w)) > 3 or re.search(r'[.,!?:;]$', w) or long_: groups.append(cur); cur = []
 if cur: groups.append(cur)
 for gi, g in enumerate(groups):
     t0 = tm[g[0]][0]; t1 = tm[groups[gi + 1][0]][0] if gi + 1 < len(groups) else TOT + 0.6
     t1 = min(t1, tm[g[-1]][1] + 0.6)
     txt = ' '.join(script[k] for k in g).strip(',.;:').upper()
     key = any(n(script[k]) in KEY for k in g)
-    pop = r'{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}'
+    fs = '' if len(txt) <= 12 else r'\fs%d' % max(78, int(124 * 12 / len(txt)))
+    pop = r'{\pos(540,1190)' + fs + r'\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}'
     ev(2, t0, t1, 'MotCle' if key else 'Mot', pop + esc(txt))
 
 # 2. titre en haut (toute la vidéo)
