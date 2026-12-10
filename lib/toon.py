@@ -47,9 +47,21 @@ def mat(name, color, rough=0.55, emit=None, strength=0.0, metal=0.0, sss=0.0):
         b.inputs['Emission Color'].default_value = (*emit, 1); b.inputs['Emission Strength'].default_value = strength
     _MATS[k] = m; return m
 
-def _link(o, parent):
-    bpy.context.collection.objects.link(o) if o.name not in bpy.context.collection.objects else None
+import bmesh
+from mathutils import Matrix
+_MESH = {}
+def _mesh(k, build, smooth=True):
+    if k in _MESH: return _MESH[k]
+    bm = bmesh.new(); build(bm)
+    me = bpy.data.meshes.new('m_' + str(len(_MESH))); bm.to_mesh(me); bm.free()
+    for p in me.polygons: p.use_smooth = smooth
+    me.materials.append(None); _MESH[k] = me; return me
+
+def _obj(name, me, m, parent, loc, rot, scale):
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
+    o.material_slots[0].link = 'OBJECT'; o.material_slots[0].material = m
     if parent: o.parent = parent
+    o.location = loc; o.rotation_euler = rot; o.scale = scale
     return o
 
 def empty(name, loc=(0, 0, 0), parent=None, rot=(0, 0, 0)):
@@ -57,52 +69,52 @@ def empty(name, loc=(0, 0, 0), parent=None, rot=(0, 0, 0)):
     e.parent = parent; e.location = loc; e.rotation_euler = rot; e.empty_display_size = 0.2
     return e
 
-def _finish(o, m, parent, loc, rot, scale, smooth=True, subd=0):
-    o.data.materials.append(m)
-    if parent: o.parent = parent
-    o.location = loc; o.rotation_euler = rot; o.scale = scale
-    if smooth:
-        for p in o.data.polygons: p.use_smooth = True
-    if subd:
-        md = o.modifiers.new('sub', 'SUBSURF'); md.levels = subd; md.render_levels = subd
-    return o
-
 def sphere(name, r, loc, m, parent=None, scale=(1, 1, 1), rot=(0, 0, 0), seg=32, ring=16):
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=r, segments=seg, ring_count=ring, location=(0, 0, 0))
-    o = bpy.context.active_object; o.name = name
-    return _finish(o, m, parent, loc, rot, scale)
+    me = _mesh(('sph', seg, ring), lambda bm: bmesh.ops.create_uvsphere(bm, u_segments=seg, v_segments=ring, radius=1.0))
+    return _obj(name, me, m, parent, loc, rot, (r * scale[0], r * scale[1], r * scale[2]))
 
 def capsule(name, r, L, loc, m, parent=None, rot=(0, 0, 0), r2=None):
     """Capsule verticale de longueur L (du haut z=0 vers le bas z=-L), rayon r (r2 en bas)."""
     r2 = r if r2 is None else r2
-    bpy.ops.mesh.primitive_cylinder_add(radius=1, depth=1, vertices=24, location=(0, 0, 0))
-    o = bpy.context.active_object; o.name = name
-    for v in o.data.vertices:
-        rr = r if v.co.z > 0 else r2
-        v.co = Vector((v.co.x * rr, v.co.y * rr, -L / 2 + v.co.z * L))
-    o.data.update()
-    o = _finish(o, m, parent, loc, rot, (1, 1, 1))
-    sphere(name + '_t', r, (0, 0, 0), m, o, seg=24, ring=12)
-    sphere(name + '_b', r2, (0, 0, -L), m, o, seg=24, ring=12)
-    return o
+    def build(bm):
+        bmesh.ops.create_cone(bm, cap_ends=False, segments=24, radius1=r2, radius2=r, depth=L, matrix=Matrix.Translation((0, 0, -L / 2)))
+        bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=12, radius=r)
+        bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=12, radius=r2, matrix=Matrix.Translation((0, 0, -L)))
+    me = _mesh(('cap', round(r, 4), round(L, 4), round(r2, 4)), build)
+    return _obj(name, me, m, parent, loc, rot, (1, 1, 1))
 
 def box(name, size, loc, m, parent=None, rot=(0, 0, 0), bevel=0.08):
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 0))
-    o = bpy.context.active_object; o.name = name
-    o.scale = size; bpy.ops.object.transform_apply(scale=True)
-    if bevel:
-        md = o.modifiers.new('bev', 'BEVEL'); md.width = bevel; md.segments = 4
-    return _finish(o, m, parent, loc, rot, (1, 1, 1))
+    def build(bm):
+        bmesh.ops.create_cube(bm, size=1.0, matrix=Matrix.Diagonal((size[0], size[1], size[2], 1)))
+        if bevel:
+            bmesh.ops.bevel(bm, geom=list(bm.edges), offset=min(bevel, min(size) * 0.45), segments=3, affect='EDGES', profile=0.5)
+    me = _mesh(('box', tuple(round(x, 4) for x in size), bevel), build, smooth=False)
+    return _obj(name, me, m, parent, loc, rot, (1, 1, 1))
+
+def cone(name, r, h, loc, m, parent=None, rot=(0, 0, 0), r2=None, segs=32):
+    r2 = r if r2 is None else r2
+    me = _mesh(('cone', round(r, 4), round(h, 4), round(r2, 4), segs), lambda bm: bmesh.ops.create_cone(bm, cap_ends=True, segments=segs, radius1=r, radius2=r2, depth=h))
+    return _obj(name, me, m, parent, loc, rot, (1, 1, 1))
 
 def torus(name, R, r, loc, m, parent=None, rot=(0, 0, 0), arc=None, scale=(1, 1, 1)):
-    bpy.ops.mesh.primitive_torus_add(major_radius=R, minor_radius=r, major_segments=40, minor_segments=12, location=(0, 0, 0))
-    o = bpy.context.active_object; o.name = name
-    if arc:        # garder seulement un arc (angle en radians, centré vers -Z : sourire)
-        import bmesh
-        bm = bmesh.new(); bm.from_mesh(o.data)
-        kill = [v for v in bm.verts if abs(math.atan2(v.co.x, -v.co.y)) > arc / 2]
-        bmesh.ops.delete(bm, geom=kill, context='VERTS'); bm.to_mesh(o.data); bm.free()
-    return _finish(o, m, parent, loc, rot, scale)
+    def build(bm):
+        MS, ns = 40, 12; rings = []
+        for i in range(MS + 1 if arc else MS):
+            a = (-arc / 2 + arc * i / MS) if arc else 2 * math.pi * i / MS
+            # arc centré vers -Y (sourire après rotation)
+            cx, cy = R * math.sin(a), -R * math.cos(a)
+            ring = []
+            for j in range(ns):
+                b = 2 * math.pi * j / ns
+                d = R + r * math.cos(b)
+                ring.append(bm.verts.new((d * math.sin(a), -d * math.cos(a), r * math.sin(b))))
+            rings.append(ring)
+        n = len(rings)
+        for i in range(n if not arc else n - 1):
+            r1, r2_ = rings[i], rings[(i + 1) % n]
+            for j in range(ns): bm.faces.new((r1[j], r1[(j + 1) % ns], r2_[(j + 1) % ns], r2_[j]))
+    me = _mesh(('tor', round(R, 4), round(r, 4), arc), build)
+    return _obj(name, me, m, parent, loc, rot, scale)
 
 def text(name, body, loc, m, size=1.0, parent=None, rot=(math.pi / 2, 0, 0)):
     cu = bpy.data.curves.new(name, 'FONT'); cu.body = body; cu.size = size; cu.align_x = 'CENTER'; cu.align_y = 'CENTER'
@@ -221,13 +233,11 @@ def hair_(c, H, HA, style):
     n = c['name']
     if style == 'bald': return
     if style in ('short', 'spiky', 'curly', 'afro', 'ponytail', 'pigtails', 'bob', 'long', 'mohawk', 'swoop', 'bun', 'cap'):
-        cap = sphere(n + '_hcap', 0.82, (0, 0.05, 0.12), HA, H, scale=(1.02, 1.0, 0.92))
-        # couper l'avant bas (le visage reste visible)
-        import bmesh
-        bm = bmesh.new(); bm.from_mesh(cap.data)
-        kill = [v for v in bm.verts if (v.co.y < -0.2 and v.co.z < 0.3) or (v.co.z < -0.3 and v.co.y < 0.3) or v.co.z < -0.62]
-        bmesh.ops.delete(bm, geom=kill, context='VERTS'); bm.to_mesh(cap.data); bm.free()
-        for p in cap.data.polygons: p.use_smooth = True
+        def build(bm):
+            bmesh.ops.create_uvsphere(bm, u_segments=40, v_segments=20, radius=0.82, matrix=Matrix.Diagonal((1.02, 1.0, 0.92, 1)))
+            kill = [v for v in bm.verts if (v.co.y < -0.2 * 0.82 and v.co.z < 0.3 * 0.75) or (v.co.z < -0.3 * 0.75 and v.co.y < 0.3 * 0.82) or v.co.z < -0.62 * 0.75]
+            bmesh.ops.delete(bm, geom=kill, context='VERTS')
+        cap = _obj(n + '_hcap', _mesh(('hcap',), build), HA, H, (0, 0.05, 0.12), (0, 0, 0), (1, 1, 1))
         md = cap.modifiers.new('solid', 'SOLIDIFY'); md.thickness = 0.06
     rnd = random.Random(hash(n) % 1000)
     if style == 'spiky':
