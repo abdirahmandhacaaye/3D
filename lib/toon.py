@@ -22,6 +22,14 @@ def _fcurves(idb):
 
 def key(o, f, loc=None, rot=None, scale=None):
     paths = []
+    if f > 1:  # 1re clé après l'image 1 : on garde d'abord la valeur de repos (sinon elle s'applique dès le début)
+        have = {fc.data_path for fc in _fcurves(o)}
+        for pth, v in (('location', loc), ('rotation_euler', rot), ('scale', scale)):
+            if v is not None and pth not in have:
+                o.keyframe_insert(pth, frame=1)
+                for fc in _fcurves(o):
+                    if fc.data_path == pth:
+                        for kp in fc.keyframe_points: kp.interpolation = 'CONSTANT'
     if loc is not None: o.location = loc; o.keyframe_insert('location', frame=f); paths.append('location')
     if rot is not None: o.rotation_euler = rot; o.keyframe_insert('rotation_euler', frame=f); paths.append('rotation_euler')
     if scale is not None: o.scale = scale; o.keyframe_insert('scale', frame=f); paths.append('scale')

@@ -1,0 +1,196 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Titre,Luckiest Guy,104,&H0000D8FF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,5,8,40,40,150,1
+Style: Mot,Luckiest Guy,124,&H0000E6FF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,10,5,5,60,60,0,1
+Style: MotCle,Luckiest Guy,148,&H003C46FF,&H000000FF,&H00FFFFFF,&H64000000,0,0,0,0,100,100,2,0,1,10,6,5,60,60,0,1
+Style: Abo,Luckiest Guy,80,&H001A1AE6,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: AboTxt,Luckiest Guy,84,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,4,3,5,0,0,0,1
+Style: Question,Luckiest Guy,118,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,6,4,5,0,0,0,1
+Style: Ou,Luckiest Guy,90,&H0000E6FF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,4,5,0,0,0,1
+Style: Filigrane,Inter,40,&H50FFFFFF,&H000000FF,&H80000000,&H00000000,1,0,0,0,100,100,1,0,1,2,0,6,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:00.16,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DANS
+Dialogue: 2,0:00:00.16,0:00:00.34,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}CETTE
+Dialogue: 2,0:00:00.34,0:00:00.84,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}VILLE
+Dialogue: 2,0:00:00.84,0:00:01.12,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE JOUR
+Dialogue: 2,0:00:01.12,0:00:01.96,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE TES DIX ANS
+Dialogue: 2,0:00:01.96,0:00:02.32,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TU REÇOIS
+Dialogue: 2,0:00:02.32,0:00:03.46,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}UN SUPER-POUVOIR
+Dialogue: 2,0:00:03.46,0:00:03.92,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TU VOIS
+Dialogue: 2,0:00:03.92,0:00:04.22,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE MAIRE
+Dialogue: 2,0:00:04.22,0:00:04.52,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}OUVRE
+Dialogue: 2,0:00:04.52,0:00:04.84,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}UNE BOÎTE
+Dialogue: 2,0:00:04.84,0:00:05.10,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DORÉE
+Dialogue: 2,0:00:05.10,0:00:05.88,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SUR L'ESTRADE
+Dialogue: 2,0:00:05.88,0:00:06.36,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ET TON POUVOIR
+Dialogue: 2,0:00:06.36,0:00:06.66,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SORT
+Dialogue: 2,0:00:06.66,0:00:06.86,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DANS
+Dialogue: 2,0:00:06.86,0:00:07.24,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}UN GRAND
+Dialogue: 2,0:00:07.24,0:00:07.82,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}FLASH
+Dialogue: 2,0:00:07.82,0:00:08.14,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}KARIM
+Dialogue: 2,0:00:08.14,0:00:09.48,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}A EU LA SUPER-FORCE
+Dialogue: 2,0:00:09.48,0:00:09.88,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}IL SOULÈVE
+Dialogue: 2,0:00:09.88,0:00:10.50,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE BUS DE L'ÉCOLE
+Dialogue: 2,0:00:10.50,0:00:10.76,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AVEC
+Dialogue: 2,0:00:10.76,0:00:11.18,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}UN SEUL
+Dialogue: 2,0:00:11.18,0:00:11.54,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DOIGT
+Dialogue: 2,0:00:11.54,0:00:11.76,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SARAH
+Dialogue: 2,0:00:11.76,0:00:12.02,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}VOLE
+Dialogue: 2,0:00:12.02,0:00:12.32,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PLUS
+Dialogue: 2,0:00:12.32,0:00:12.48,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}HAUT
+Dialogue: 2,0:00:12.48,0:00:12.86,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}QUE LA TOUR
+Dialogue: 2,0:00:12.86,0:00:13.50,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE L'HORLOGE
+Dialogue: 2,0:00:13.50,0:00:13.92,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ET LE BOULANGER
+Dialogue: 2,0:00:13.92,0:00:14.24,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}CUIT
+Dialogue: 2,0:00:14.24,0:00:14.70,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SES CROISSANTS
+Dialogue: 2,0:00:14.70,0:00:14.90,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AVEC
+Dialogue: 2,0:00:14.90,0:00:15.22,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DES YEUX
+Dialogue: 2,0:00:15.22,0:00:15.80,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LASER
+Dialogue: 2,0:00:15.80,0:00:16.30,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}IL N'Y A QU'UNE
+Dialogue: 2,0:00:16.30,0:00:16.54,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}RÈGLE
+Dialogue: 2,0:00:16.54,0:00:16.70,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}
+Dialogue: 2,0:00:16.70,0:00:17.34,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TON POUVOIR
+Dialogue: 2,0:00:17.34,0:00:17.82,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TU LE GARDES
+Dialogue: 2,0:00:17.82,0:00:18.00,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUTE
+Dialogue: 2,0:00:18.00,0:00:18.46,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TA VIE
+Dialogue: 2,0:00:18.46,0:00:19.12,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PAS D'ÉCHANGE
+Dialogue: 2,0:00:19.12,0:00:19.72,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PAS DE RETOUR
+Dialogue: 2,0:00:19.72,0:00:19.96,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE JOUR
+Dialogue: 2,0:00:19.96,0:00:20.72,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE MES DIX ANS
+Dialogue: 2,0:00:20.72,0:00:21.02,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE MAIRE
+Dialogue: 2,0:00:21.02,0:00:21.24,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}A OUVERT
+Dialogue: 2,0:00:21.24,0:00:21.74,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MA BOÎTE
+Dialogue: 2,0:00:21.74,0:00:22.18,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ET IL A LU 
+Dialogue: 2,0:00:22.18,0:00:22.54,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PARLER
+Dialogue: 2,0:00:22.54,0:00:23.34,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AUX PIGEONS
+Dialogue: 2,0:00:23.34,0:00:23.44,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUTE
+Dialogue: 2,0:00:23.44,0:00:23.88,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LA PLACE
+Dialogue: 2,0:00:23.88,0:00:24.50,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}A ÉCLATÉ
+Dialogue: 2,0:00:24.50,0:00:24.90,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE RIRE
+Dialogue: 2,0:00:24.90,0:00:25.40,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DEPUIS
+Dialogue: 2,0:00:25.40,0:00:25.52,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUT
+Dialogue: 2,0:00:25.52,0:00:25.70,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE MONDE
+Dialogue: 2,0:00:25.70,0:00:26.11,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}M'APPELLE
+Dialogue: 2,0:00:26.11,0:00:26.52,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}YANIS
+Dialogue: 2,0:00:26.52,0:00:27.02,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE PIGEON
+Dialogue: 2,0:00:27.02,0:00:27.20,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PENDANT
+Dialogue: 2,0:00:27.20,0:00:27.58,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}QUE LES AUTRES
+Dialogue: 2,0:00:27.58,0:00:28.02,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}VOLENT
+Dialogue: 2,0:00:28.02,0:00:28.30,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MOI
+Dialogue: 2,0:00:28.30,0:00:28.90,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}JE DISCUTE
+Dialogue: 2,0:00:28.90,0:00:29.08,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AVEC
+Dialogue: 2,0:00:29.08,0:00:29.54,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ROGER
+Dialogue: 2,0:00:29.54,0:00:29.78,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE PIGEON
+Dialogue: 2,0:00:29.78,0:00:30.16,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DU TOIT
+Dialogue: 2,0:00:30.16,0:00:30.68,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}JUSQU'AU
+Dialogue: 2,0:00:30.68,0:00:30.82,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}JOUR
+Dialogue: 2,0:00:30.82,0:00:31.24,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE LA FÊTE
+Dialogue: 2,0:00:31.24,0:00:31.86,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE L'ÉCOLE
+Dialogue: 2,0:00:31.86,0:00:32.28,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE BUS ÉTAIT
+Dialogue: 2,0:00:32.28,0:00:32.58,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}GARÉ
+Dialogue: 2,0:00:32.58,0:00:32.86,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}EN HAUT
+Dialogue: 2,0:00:32.86,0:00:33.30,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE LA RUE
+Dialogue: 2,0:00:33.30,0:00:33.46,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AVEC
+Dialogue: 2,0:00:33.46,0:00:33.68,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUTE
+Dialogue: 2,0:00:33.68,0:00:34.00,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LA CLASSE
+Dialogue: 2,0:00:34.00,0:00:34.40,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DEDANS
+Dialogue: 2,0:00:34.40,0:00:34.64,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ET LÀ
+Dialogue: 2,0:00:34.64,0:00:35.10,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}CRAC
+Dialogue: 2,0:00:35.10,0:00:35.32,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}!
+Dialogue: 2,0:00:35.32,0:00:35.64,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE FREIN
+Dialogue: 2,0:00:35.64,0:00:36.16,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}A LÂCHÉ
+Dialogue: 2,0:00:36.16,0:00:36.98,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE BUS A DÉVALÉ
+Dialogue: 2,0:00:36.98,0:00:37.22,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LA RUE
+Dialogue: 2,0:00:37.22,0:00:37.44,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUT
+Dialogue: 2,0:00:37.44,0:00:37.64,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DROIT
+Dialogue: 2,0:00:37.64,0:00:37.78,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}VERS
+Dialogue: 2,0:00:37.78,0:00:38.34,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LA PISCINE
+Dialogue: 2,0:00:38.34,0:00:38.56,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}KARIM
+Dialogue: 2,0:00:38.56,0:00:38.76,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}A VOULU
+Dialogue: 2,0:00:38.76,0:00:39.38,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}L'ARRÊTER
+Dialogue: 2,0:00:39.38,0:00:39.46,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MAIS
+Dialogue: 2,0:00:39.46,0:00:39.88,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}IL GLISSAIT
+Dialogue: 2,0:00:39.88,0:00:40.62,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SUR SES BASKETS
+Dialogue: 2,0:00:40.62,0:00:40.80,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SARAH
+Dialogue: 2,0:00:40.80,0:00:41.10,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}A VOULU
+Dialogue: 2,0:00:41.10,0:00:41.74,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}L'ATTRAPER
+Dialogue: 2,0:00:41.74,0:00:41.82,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MAIS
+Dialogue: 2,0:00:41.82,0:00:41.92,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ELLE
+Dialogue: 2,0:00:41.92,0:00:42.06,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AVAIT
+Dialogue: 2,0:00:42.06,0:00:42.70,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE VERTIGE
+Dialogue: 2,0:00:42.70,0:00:42.98,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ET LES YEUX
+Dialogue: 2,0:00:42.98,0:00:43.14,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LASER
+Dialogue: 2,0:00:43.14,0:00:43.58,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DU BOULANGER
+Dialogue: 2,0:00:43.58,0:00:43.80,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}?
+Dialogue: 2,0:00:43.80,0:00:44.30,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ILS ONT JUSTE
+Dialogue: 2,0:00:44.30,0:00:44.56,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}GRILLÉ
+Dialogue: 2,0:00:44.56,0:00:45.08,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}UNE BAGUETTE
+Dialogue: 2,0:00:45.08,0:00:45.26,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ALORS
+Dialogue: 2,0:00:45.26,0:00:45.74,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}J'AI CRIÉ
+Dialogue: 2,0:00:45.74,0:00:45.92,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}
+Dialogue: 2,0:00:45.92,0:00:46.10,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ROGER
+Dialogue: 2,0:00:46.10,0:00:46.42,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}!
+Dialogue: 2,0:00:46.42,0:00:46.64,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}APPELLE
+Dialogue: 2,0:00:46.64,0:00:46.84,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUT
+Dialogue: 2,0:00:46.84,0:00:47.10,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE MONDE
+Dialogue: 2,0:00:47.10,0:00:47.34,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}!
+Dialogue: 2,0:00:47.34,0:00:47.74,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ET LE CIEL
+Dialogue: 2,0:00:47.74,0:00:48.26,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}EST DEVENU
+Dialogue: 2,0:00:48.26,0:00:48.52,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}GRIS
+Dialogue: 2,0:00:48.52,0:00:48.90,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MILLE
+Dialogue: 2,0:00:48.90,0:00:49.42,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PIGEONS
+Dialogue: 2,0:00:49.42,0:00:49.58,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PUIS
+Dialogue: 2,0:00:49.58,0:00:50.20,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DIX MILLE
+Dialogue: 2,0:00:50.20,0:00:50.76,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ILS ONT ATTRAPÉ
+Dialogue: 2,0:00:50.76,0:00:51.68,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE BUS PAR LE TOIT
+Dialogue: 2,0:00:51.68,0:00:52.02,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ET ILS L'ONT
+Dialogue: 2,0:00:52.02,0:00:52.38,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SOULEVÉ
+Dialogue: 2,0:00:52.38,0:00:52.64,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}JUSTE
+Dialogue: 2,0:00:52.64,0:00:52.96,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AU-DESSUS
+Dialogue: 2,0:00:52.96,0:00:53.46,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE LA PISCINE
+Dialogue: 2,0:00:53.46,0:00:53.70,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PUIS
+Dialogue: 2,0:00:53.70,0:00:54.04,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}ILS L'ONT
+Dialogue: 2,0:00:54.04,0:00:54.48,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}REPOSÉ
+Dialogue: 2,0:00:54.48,0:00:54.66,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUT
+Dialogue: 2,0:00:54.66,0:00:55.02,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DOUCEMENT
+Dialogue: 2,0:00:55.02,0:00:55.64,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}SUR LA PELOUSE
+Dialogue: 2,0:00:55.64,0:00:56.12,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MAINTENANT
+Dialogue: 2,0:00:56.12,0:00:56.20,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DANS
+Dialogue: 2,0:00:56.20,0:00:56.36,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}CETTE
+Dialogue: 2,0:00:56.36,0:00:56.82,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}VILLE
+Dialogue: 2,0:00:56.82,0:00:57.06,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE JOUR
+Dialogue: 2,0:00:57.06,0:00:57.76,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DE TES DIX ANS
+Dialogue: 2,0:00:57.76,0:00:57.90,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}TOUT
+Dialogue: 2,0:00:57.90,0:00:58.12,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE MONDE
+Dialogue: 2,0:00:58.12,0:00:58.42,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}DEMANDE
+Dialogue: 2,0:00:58.42,0:00:58.72,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}LE MÊME
+Dialogue: 2,0:00:58.72,0:00:59.06,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}POUVOIR
+Dialogue: 2,0:00:59.06,0:00:59.35,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}
+Dialogue: 2,0:00:59.35,0:00:59.64,Mot,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}PARLER
+Dialogue: 2,0:00:59.64,0:01:00.22,MotCle,,0,0,0,,{\pos(540,1190)\fscx70\fscy70\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}AUX PIGEONS
+Dialogue: 1,0:00:00.00,0:01:05.36,Titre,,0,0,0,,LE PIRE SUPER-POUVOIR...\NOU LE MEILLEUR ?
+Dialogue: 3,0:00:03.00,0:00:05.10,Abo,,0,0,0,,{\an5\pos(540,1640)\bord0\shad0\1c&H1A1AE6&\p1\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}m 30 0 l 570 0 b 600 0 600 0 600 30 l 600 110 b 600 140 600 140 570 140 l 30 140 b 0 140 0 140 0 110 l 0 30 b 0 0 0 0 30 0{\p0}
+Dialogue: 4,0:00:03.00,0:00:05.10,AboTxt,,0,0,0,,{\an5\pos(540,1642)\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(700,800,\fscx112\fscy112)\t(800,900,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}ABONNE-TOI !
+Dialogue: 3,0:00:10.00,0:00:12.10,Abo,,0,0,0,,{\an5\pos(540,1640)\bord0\shad0\1c&H1A1AE6&\p1\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}m 30 0 l 570 0 b 600 0 600 0 600 30 l 600 110 b 600 140 600 140 570 140 l 30 140 b 0 140 0 140 0 110 l 0 30 b 0 0 0 0 30 0{\p0}
+Dialogue: 4,0:00:10.00,0:00:12.10,AboTxt,,0,0,0,,{\an5\pos(540,1642)\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(700,800,\fscx112\fscy112)\t(800,900,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}ABONNE-TOI !
+Dialogue: 3,0:00:20.00,0:00:22.10,Abo,,0,0,0,,{\an5\pos(540,1640)\bord0\shad0\1c&H1A1AE6&\p1\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}m 30 0 l 570 0 b 600 0 600 0 600 30 l 600 110 b 600 140 600 140 570 140 l 30 140 b 0 140 0 140 0 110 l 0 30 b 0 0 0 0 30 0{\p0}
+Dialogue: 4,0:00:20.00,0:00:22.10,AboTxt,,0,0,0,,{\an5\pos(540,1642)\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(700,800,\fscx112\fscy112)\t(800,900,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}ABONNE-TOI !
+Dialogue: 3,0:00:30.00,0:00:32.10,Abo,,0,0,0,,{\an5\pos(540,1640)\bord0\shad0\1c&H1A1AE6&\p1\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}m 30 0 l 570 0 b 600 0 600 0 600 30 l 600 110 b 600 140 600 140 570 140 l 30 140 b 0 140 0 140 0 110 l 0 30 b 0 0 0 0 30 0{\p0}
+Dialogue: 4,0:00:30.00,0:00:32.10,AboTxt,,0,0,0,,{\an5\pos(540,1642)\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(700,800,\fscx112\fscy112)\t(800,900,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}ABONNE-TOI !
+Dialogue: 3,0:00:40.00,0:00:42.10,Abo,,0,0,0,,{\an5\pos(540,1640)\bord0\shad0\1c&H1A1AE6&\p1\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}m 30 0 l 570 0 b 600 0 600 0 600 30 l 600 110 b 600 140 600 140 570 140 l 30 140 b 0 140 0 140 0 110 l 0 30 b 0 0 0 0 30 0{\p0}
+Dialogue: 4,0:00:40.00,0:00:42.10,AboTxt,,0,0,0,,{\an5\pos(540,1642)\fscx0\fscy0\t(0,150,\fscx108\fscy108)\t(150,250,\fscx100\fscy100)\t(700,800,\fscx112\fscy112)\t(800,900,\fscx100\fscy100)\t(1900,2100,\fscx0\fscy0)}ABONNE-TOI !
+Dialogue: 3,0:01:00.22,0:01:05.36,Abo,,0,0,0,,{\an5\pos(540,640)\bord0\shad0\1c&H1A1AE6&\p1\fscx0\fscy0\t(0,180,\fscx106\fscy106)\t(180,280,\fscx100\fscy100)}m 30 0 l 690 0 b 720 0 720 0 720 30 l 720 140 b 720 170 720 170 690 170 l 30 170 b 0 170 0 170 0 140 l 0 30 b 0 0 0 0 30 0{\p0}
+Dialogue: 4,0:01:00.22,0:01:05.36,Question,,0,0,0,,{\an5\pos(540,642)\fscx0\fscy0\t(0,180,\fscx106\fscy106)\t(180,280,\fscx100\fscy100)}FORCE
+Dialogue: 4,0:01:00.57,0:01:05.36,Ou,,0,0,0,,{\an5\pos(540,770)\fscx0\fscy0\t(0,150,\fscx100\fscy100)}OU
+Dialogue: 3,0:01:00.82,0:01:05.36,Abo,,0,0,0,,{\an5\pos(540,900)\bord0\shad0\1c&HD88A1E&\p1\fscx0\fscy0\t(0,180,\fscx106\fscy106)\t(180,280,\fscx100\fscy100)}m 30 0 l 690 0 b 720 0 720 0 720 30 l 720 140 b 720 170 720 170 690 170 l 30 170 b 0 170 0 170 0 140 l 0 30 b 0 0 0 0 30 0{\p0}
+Dialogue: 4,0:01:00.82,0:01:05.36,Question,,0,0,0,,{\an5\pos(540,902)\fscx0\fscy0\t(0,180,\fscx106\fscy106)\t(180,280,\fscx100\fscy100)}PIGEON ?
+Dialogue: 0,0:00:00.00,0:01:05.36,Filigrane,,0,0,0,,{\an6\pos(1040,1400)}@abdicity.3d
