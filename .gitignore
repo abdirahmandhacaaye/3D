@@ -3,3 +3,4 @@ __pycache__/
 *.log
 episodes/*/test/
 episodes/*/frames/
+*.mp4
