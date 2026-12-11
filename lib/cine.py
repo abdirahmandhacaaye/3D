@@ -46,9 +46,14 @@ def render(D, last):
     a = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
     W = int(a[0]) if a else 540; f0 = int(a[1]) if len(a) > 1 else 1; f1 = min(int(a[2]) if len(a) > 2 else last, last)
     out = os.path.join(D, a[5] if len(a) > 5 else 'frames'); os.makedirs(out, exist_ok=True)
-    sc.render.engine = 'CYCLES'; sc.cycles.samples = int(os.environ.get('CSAMP', '6')); sc.cycles.use_denoising = True; sc.render.use_persistent_data = True
+    sc.render.engine = 'CYCLES'; sc.cycles.samples = int(os.environ.get('CSAMP', '3')); sc.cycles.use_denoising = True; sc.render.use_persistent_data = True
     sc.cycles.denoiser = 'OPENIMAGEDENOISE'; sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 2
     sc.cycles.transmission_bounces = 2; sc.cycles.transparent_max_bounces = 4; sc.cycles.use_adaptive_sampling = True
+    if os.environ.get('ENGINE') == 'EEVEE':
+        sc.render.engine = 'BLENDER_EEVEE_NEXT'; ee = sc.eevee
+        ee.taa_render_samples = int(os.environ.get('ESAMP', '16')); ee.use_shadows = True
+        ee.use_raytracing = True; ee.ray_tracing_options.resolution_scale = '2'
+        ee.use_gtao = True; ee.fast_gi_method = 'GLOBAL_ILLUMINATION'
     sc.render.resolution_x = W; sc.render.resolution_y = int(W * 16 / 9); sc.render.fps = 30
     sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'
     sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 93
