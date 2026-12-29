@@ -6,13 +6,13 @@ import toon
 from toon import mat, box, sphere, capsule, torus, empty, cone, _base_mats
 
 def bloc(name, skin, shirt, pants, hair=(0.55, 0.28, 0.1), hairstyle='swoop', shoes=(0.95, 0.95, 0.95),
-         loc=(0, 0, 0), rotz=0.0, scale=1.0, jacket=None, logo=None, extras=()):
+         loc=(0, 0, 0), rotz=0.0, scale=1.0, jacket=None, logo=None, extras=(), capcol=(0.9, 0.15, 0.15)):
     """Avatar en blocs, ~4.1 unités de haut, face vers -Y. jacket = couleur d'une veste ouverte par-dessus le t-shirt."""
     _base_mats(); BLACK, SHINE = toon.BLACK, toon.SHINE
     SK = mat(name + '_skin', skin, 0.6); SH = mat(name + '_shirt', shirt, 0.75)
     PA = mat(name + '_pants', pants, 0.8); HA = mat(name + '_hair', hair, 0.6); SO = mat(name + '_shoe', shoes, 0.6)
     JK = mat(name + '_jk', jacket, 0.75) if jacket else SH
-    c = {'name': name}
+    c = {'name': name, 'capcol': capcol}
     root = empty(name, loc, rot=(0, 0, rotz)); root.scale = (scale,) * 3; c['root'] = root
     hips = empty(name + '_hips', (0, 0, 1.25), root); c['hips'] = hips
     # jambes : blocs droits + chaussure
@@ -93,7 +93,7 @@ def cheveux(c, H, HA, style):
         for s_ in (-1, 1): box(n + '_hsd', (0.12, 0.5, 0.42), (s_ * 0.42, 0.05, 0.08), HA, H, bevel=0.05)
         box(n + '_hsb', (0.8, 0.2, 0.55), (0, 0.38, 0.05), HA, H, bevel=0.08)
     elif style == 'cap':
-        CM = mat(n + '_capm', (0.9, 0.15, 0.15), 0.6)
+        CM = mat(n + '_capm', c['capcol'], 0.6)
         sphere(n + '_capd', 0.47, (0, 0.02, 0.27), CM, H, scale=(1.02, 1.02, 0.6), seg=32, ring=16)
         box(n + '_capv', (0.55, 0.38, 0.05), (0, -0.52, 0.2), CM, H, bevel=0.03)
         for s_ in (-1, 1): sphere(n + '_capc', 0.11, (s_ * 0.43, 0.0, 0.0), HA, H)

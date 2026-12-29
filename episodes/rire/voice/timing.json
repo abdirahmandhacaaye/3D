@@ -1,0 +1,1817 @@
+{
+ "total": 72.157,
+ "segs": [
+  {
+   "start": 0.0,
+   "text": "Dans cette ville, quand tu rigoles, tu grandis.",
+   "end": 2.26
+  },
+  {
+   "start": 2.26,
+   "text": "Tu vois, un petit rire, et tu prends dix centimètres.",
+   "end": 4.64
+  },
+  {
+   "start": 4.64,
+   "text": "Un gros fou rire, et tu dépasses les maisons.",
+   "end": 6.76
+  },
+  {
+   "start": 6.76,
+   "text": "Le facteur rigole à chaque blague, alors il donne le courrier directement au deuxième étage.",
+   "end": 10.7
+  },
+  {
+   "start": 10.7,
+   "text": "La boulangère, elle, ne rigole jamais.",
+   "end": 12.72
+  },
+  {
+   "start": 12.72,
+   "text": "Elle est si petite qu'elle vend ses croissants debout sur un tabouret.",
+   "end": 15.44
+  },
+  {
+   "start": 15.44,
+   "text": "Il n'y a qu'une règle : ne jamais raconter de blague à l'école.",
+   "end": 18.12
+  },
+  {
+   "start": 18.12,
+   "text": "Parce que la dernière fois, le directeur a ri si fort qu'il a traversé le toit.",
+   "end": 21.48
+  },
+  {
+   "start": 21.48,
+   "text": "Moi, c'est Malik.",
+   "end": 22.62
+  },
+  {
+   "start": 22.62,
+   "text": "Et moi, je suis le roi des blagues.",
+   "end": 24.24
+  },
+  {
+   "start": 24.24,
+   "text": "Alors chaque matin, maman me colle un pansement sur la bouche.",
+   "end": 26.66
+  },
+  {
+   "start": 26.66,
+   "text": "À l'école, je reste sérieux.",
+   "end": 27.94
+  },
+  {
+   "start": 27.94,
+   "text": "Pendant les maths, à la cantine, même quand le prof s'assoit sur son chewing-gum.",
+   "end": 31.18
+  },
+  {
+   "start": 31.18,
+   "text": "Jusqu'au jour du grand coup de vent.",
+   "end": 32.84
+  },
+  {
+   "start": 32.84,
+   "text": "Le vent a soufflé si fort qu'il a emporté le chat de la boulangère tout en haut de la tour de l'horloge.",
+   "end": 37.1
+  },
+  {
+   "start": 37.1,
+   "text": "Les pompiers ont sorti leur échelle.",
+   "end": 38.48
+  },
+  {
+   "start": 38.48,
+   "text": "Trop courte.",
+   "end": 39.1
+  },
+  {
+   "start": 39.1,
+   "text": "Le facteur a essayé de rigoler.",
+   "end": 40.44
+  },
+  {
+   "start": 40.44,
+   "text": "Mais sans blague, impossible.",
+   "end": 41.94
+  },
+  {
+   "start": 41.94,
+   "text": "Alors j'ai enlevé mon pansement, et j'ai raconté ma meilleure blague à toute la ville.",
+   "end": 45.46
+  },
+  {
+   "start": 45.46,
+   "text": "Pourquoi les poissons ne jouent jamais au tennis ?",
+   "end": 47.18
+  },
+  {
+   "start": 47.18,
+   "text": "Parce qu'ils ont peur du filet !",
+   "end": 48.44
+  },
+  {
+   "start": 48.44,
+   "text": "Silence.",
+   "end": 49.12
+  },
+  {
+   "start": 49.12,
+   "text": "Puis la boulangère a pouffé.",
+   "end": 50.24
+  },
+  {
+   "start": 50.24,
+   "text": "Puis le facteur.",
+   "end": 50.98
+  },
+  {
+   "start": 50.98,
+   "text": "Puis toute la place.",
+   "end": 51.84
+  },
+  {
+   "start": 51.84,
+   "text": "Et moi, j'ai rigolé tellement fort que je suis devenu plus grand que la tour.",
+   "end": 55.32
+  },
+  {
+   "start": 55.32,
+   "text": "J'ai attrapé le chat du bout des doigts, et je l'ai posé tout doucement dans les bras de la boulangère.",
+   "end": 59.02
+  },
+  {
+   "start": 59.02,
+   "text": "Elle a tellement ri qu'elle a enfin vu par-dessus son comptoir.",
+   "end": 61.68
+  },
+  {
+   "start": 61.68,
+   "text": "Maintenant, dans cette ville, chaque lundi matin, c'est moi qui raconte la blague de la semaine, sur la place, avec un mégaphone.",
+   "end": 66.94
+  },
+  {
+   "start": 66.94,
+   "text": "Et toi, tu préfères grandir quand tu rigoles, ou rapetisser quand tu pleures ?",
+   "end": 70.0
+  },
+  {
+   "start": 70.0,
+   "text": "Écris RIRE ou PLEURS en commentaire !",
+   "end": 72.157052
+  }
+ ],
+ "words": [
+  {
+   "w": "Dans",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "cette",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "w": "ville,",
+   "start": 0.32,
+   "end": 0.54
+  },
+  {
+   "w": "quand",
+   "start": 0.78,
+   "end": 0.86
+  },
+  {
+   "w": "tu",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "w": "rigoles,",
+   "start": 1.02,
+   "end": 1.34
+  },
+  {
+   "w": "tu",
+   "start": 1.6,
+   "end": 1.64
+  },
+  {
+   "w": "grandis.",
+   "start": 1.64,
+   "end": 2.06
+  },
+  {
+   "w": "Tu",
+   "start": 2.26,
+   "end": 2.3
+  },
+  {
+   "w": "vois,",
+   "start": 2.3,
+   "end": 2.46
+  },
+  {
+   "w": "un",
+   "start": 2.66,
+   "end": 2.78
+  },
+  {
+   "w": "petit",
+   "start": 2.78,
+   "end": 2.94
+  },
+  {
+   "w": "rire",
+   "start": 2.94,
+   "end": 3.28
+  },
+  {
+   "w": "et",
+   "start": 3.28,
+   "end": 3.48
+  },
+  {
+   "w": "tu",
+   "start": 3.48,
+   "end": 3.58
+  },
+  {
+   "w": "prends",
+   "start": 3.58,
+   "end": 3.76
+  },
+  {
+   "w": "10",
+   "start": 3.76,
+   "end": 4.04
+  },
+  {
+   "w": "cm.",
+   "start": 4.04,
+   "end": 4.32
+  },
+  {
+   "w": "Un",
+   "start": 4.64,
+   "end": 4.76
+  },
+  {
+   "w": "gros",
+   "start": 4.76,
+   "end": 5.08
+  },
+  {
+   "w": "fou",
+   "start": 5.08,
+   "end": 5.26
+  },
+  {
+   "w": "rire",
+   "start": 5.26,
+   "end": 5.5
+  },
+  {
+   "w": "et",
+   "start": 5.5,
+   "end": 5.74
+  },
+  {
+   "w": "tu",
+   "start": 5.74,
+   "end": 5.88
+  },
+  {
+   "w": "dépasses",
+   "start": 5.88,
+   "end": 6.28
+  },
+  {
+   "w": "les",
+   "start": 6.28,
+   "end": 6.38
+  },
+  {
+   "w": "maisons.",
+   "start": 6.38,
+   "end": 6.62
+  },
+  {
+   "w": "Le",
+   "start": 6.76,
+   "end": 6.88
+  },
+  {
+   "w": "facteur",
+   "start": 6.88,
+   "end": 7.26
+  },
+  {
+   "w": "rigole",
+   "start": 7.26,
+   "end": 7.7
+  },
+  {
+   "w": "à",
+   "start": 7.7,
+   "end": 7.86
+  },
+  {
+   "w": "chaque",
+   "start": 7.86,
+   "end": 8.08
+  },
+  {
+   "w": "blague.",
+   "start": 8.08,
+   "end": 8.38
+  },
+  {
+   "w": "Alors",
+   "start": 8.56,
+   "end": 8.7
+  },
+  {
+   "w": "il",
+   "start": 8.7,
+   "end": 8.84
+  },
+  {
+   "w": "donne",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "w": "le",
+   "start": 8.98,
+   "end": 9.1
+  },
+  {
+   "w": "courrier",
+   "start": 9.1,
+   "end": 9.36
+  },
+  {
+   "w": "directement",
+   "start": 9.36,
+   "end": 9.86
+  },
+  {
+   "w": "au",
+   "start": 9.86,
+   "end": 10.06
+  },
+  {
+   "w": "deuxième",
+   "start": 10.06,
+   "end": 10.24
+  },
+  {
+   "w": "étage.",
+   "start": 10.24,
+   "end": 10.58
+  },
+  {
+   "w": "La",
+   "start": 10.7,
+   "end": 10.78
+  },
+  {
+   "w": "boulangère,",
+   "start": 10.78,
+   "end": 11.26
+  },
+  {
+   "w": "elle,",
+   "start": 11.36,
+   "end": 11.6
+  },
+  {
+   "w": "ne",
+   "start": 11.82,
+   "end": 11.92
+  },
+  {
+   "w": "rigole",
+   "start": 11.92,
+   "end": 12.16
+  },
+  {
+   "w": "jamais.",
+   "start": 12.16,
+   "end": 12.48
+  },
+  {
+   "w": "Elle",
+   "start": 12.72,
+   "end": 12.82
+  },
+  {
+   "w": "est",
+   "start": 12.82,
+   "end": 12.98
+  },
+  {
+   "w": "si",
+   "start": 12.98,
+   "end": 13.1
+  },
+  {
+   "w": "petite",
+   "start": 13.1,
+   "end": 13.42
+  },
+  {
+   "w": "qu",
+   "start": 13.42,
+   "end": 13.72
+  },
+  {
+   "w": "'elle",
+   "start": 13.72,
+   "end": 13.76
+  },
+  {
+   "w": "vend",
+   "start": 13.76,
+   "end": 13.9
+  },
+  {
+   "w": "ses",
+   "start": 13.9,
+   "end": 14.02
+  },
+  {
+   "w": "croissants",
+   "start": 14.02,
+   "end": 14.32
+  },
+  {
+   "w": "debout",
+   "start": 14.32,
+   "end": 14.7
+  },
+  {
+   "w": "sur",
+   "start": 14.7,
+   "end": 14.88
+  },
+  {
+   "w": "un",
+   "start": 14.88,
+   "end": 14.98
+  },
+  {
+   "w": "tabouret.",
+   "start": 14.98,
+   "end": 15.26
+  },
+  {
+   "w": "Il",
+   "start": 15.44,
+   "end": 15.54
+  },
+  {
+   "w": "n",
+   "start": 15.54,
+   "end": 15.66
+  },
+  {
+   "w": "'y",
+   "start": 15.66,
+   "end": 15.68
+  },
+  {
+   "w": "a",
+   "start": 15.68,
+   "end": 15.74
+  },
+  {
+   "w": "qu",
+   "start": 15.74,
+   "end": 15.9
+  },
+  {
+   "w": "'une",
+   "start": 15.9,
+   "end": 15.98
+  },
+  {
+   "w": "règle,",
+   "start": 15.98,
+   "end": 16.22
+  },
+  {
+   "w": "ne",
+   "start": 16.4,
+   "end": 16.54
+  },
+  {
+   "w": "jamais",
+   "start": 16.54,
+   "end": 16.9
+  },
+  {
+   "w": "raconter",
+   "start": 16.9,
+   "end": 17.26
+  },
+  {
+   "w": "de",
+   "start": 17.26,
+   "end": 17.44
+  },
+  {
+   "w": "blagues",
+   "start": 17.44,
+   "end": 17.62
+  },
+  {
+   "w": "à",
+   "start": 17.62,
+   "end": 17.74
+  },
+  {
+   "w": "l",
+   "start": 17.74,
+   "end": 17.78
+  },
+  {
+   "w": "'école.",
+   "start": 17.78,
+   "end": 17.92
+  },
+  {
+   "w": "Parce",
+   "start": 18.12,
+   "end": 18.24
+  },
+  {
+   "w": "que",
+   "start": 18.24,
+   "end": 18.34
+  },
+  {
+   "w": "la",
+   "start": 18.34,
+   "end": 18.42
+  },
+  {
+   "w": "dernière",
+   "start": 18.42,
+   "end": 18.58
+  },
+  {
+   "w": "fois,",
+   "start": 18.58,
+   "end": 18.88
+  },
+  {
+   "w": "le",
+   "start": 19.1,
+   "end": 19.18
+  },
+  {
+   "w": "directeur",
+   "start": 19.18,
+   "end": 19.54
+  },
+  {
+   "w": "arrive",
+   "start": 19.54,
+   "end": 19.74
+  },
+  {
+   "w": "si",
+   "start": 19.74,
+   "end": 20.0
+  },
+  {
+   "w": "fort",
+   "start": 20.0,
+   "end": 20.24
+  },
+  {
+   "w": "qu",
+   "start": 20.24,
+   "end": 20.46
+  },
+  {
+   "w": "'il",
+   "start": 20.46,
+   "end": 20.5
+  },
+  {
+   "w": "a",
+   "start": 20.5,
+   "end": 20.58
+  },
+  {
+   "w": "traversé",
+   "start": 20.58,
+   "end": 21.02
+  },
+  {
+   "w": "le",
+   "start": 21.02,
+   "end": 21.1
+  },
+  {
+   "w": "toit.",
+   "start": 21.1,
+   "end": 21.34
+  },
+  {
+   "w": "Moi,",
+   "start": 21.48,
+   "end": 21.66
+  },
+  {
+   "w": "c",
+   "start": 21.94,
+   "end": 22.0
+  },
+  {
+   "w": "'est",
+   "start": 22.0,
+   "end": 22.02
+  },
+  {
+   "w": "Malik.",
+   "start": 22.02,
+   "end": 22.36
+  },
+  {
+   "w": "Et",
+   "start": 22.62,
+   "end": 22.68
+  },
+  {
+   "w": "moi,",
+   "start": 22.68,
+   "end": 22.84
+  },
+  {
+   "w": "je",
+   "start": 23.06,
+   "end": 23.16
+  },
+  {
+   "w": "suis",
+   "start": 23.16,
+   "end": 23.32
+  },
+  {
+   "w": "le",
+   "start": 23.32,
+   "end": 23.44
+  },
+  {
+   "w": "roi",
+   "start": 23.44,
+   "end": 23.72
+  },
+  {
+   "w": "des",
+   "start": 23.72,
+   "end": 23.82
+  },
+  {
+   "w": "blagues.",
+   "start": 23.82,
+   "end": 24.06
+  },
+  {
+   "w": "Alors",
+   "start": 24.24,
+   "end": 24.38
+  },
+  {
+   "w": "chaque",
+   "start": 24.38,
+   "end": 24.58
+  },
+  {
+   "w": "matin,",
+   "start": 24.58,
+   "end": 24.82
+  },
+  {
+   "w": "maman",
+   "start": 25.16,
+   "end": 25.3
+  },
+  {
+   "w": "me",
+   "start": 25.3,
+   "end": 25.44
+  },
+  {
+   "w": "colle",
+   "start": 25.44,
+   "end": 25.58
+  },
+  {
+   "w": "un",
+   "start": 25.58,
+   "end": 25.72
+  },
+  {
+   "w": "pencement",
+   "start": 25.72,
+   "end": 26.02
+  },
+  {
+   "w": "sur",
+   "start": 26.02,
+   "end": 26.14
+  },
+  {
+   "w": "la",
+   "start": 26.14,
+   "end": 26.24
+  },
+  {
+   "w": "bouche.",
+   "start": 26.24,
+   "end": 26.5
+  },
+  {
+   "w": "À",
+   "start": 26.66,
+   "end": 26.78
+  },
+  {
+   "w": "l",
+   "start": 26.78,
+   "end": 26.82
+  },
+  {
+   "w": "'école,",
+   "start": 26.82,
+   "end": 26.94
+  },
+  {
+   "w": "je",
+   "start": 27.18,
+   "end": 27.3
+  },
+  {
+   "w": "reste",
+   "start": 27.3,
+   "end": 27.46
+  },
+  {
+   "w": "sérieux.",
+   "start": 27.46,
+   "end": 27.94
+  },
+  {
+   "w": "Pendant",
+   "start": 27.94,
+   "end": 28.24
+  },
+  {
+   "w": "les",
+   "start": 28.24,
+   "end": 28.34
+  },
+  {
+   "w": "maths,",
+   "start": 28.34,
+   "end": 28.6
+  },
+  {
+   "w": "à",
+   "start": 28.76,
+   "end": 28.88
+  },
+  {
+   "w": "la",
+   "start": 28.88,
+   "end": 28.96
+  },
+  {
+   "w": "cantine,",
+   "start": 28.96,
+   "end": 29.36
+  },
+  {
+   "w": "même",
+   "start": 29.6,
+   "end": 29.76
+  },
+  {
+   "w": "quand",
+   "start": 29.76,
+   "end": 29.9
+  },
+  {
+   "w": "le",
+   "start": 29.9,
+   "end": 30.02
+  },
+  {
+   "w": "prof",
+   "start": 30.02,
+   "end": 30.16
+  },
+  {
+   "w": "s",
+   "start": 30.16,
+   "end": 30.32
+  },
+  {
+   "w": "'assoit",
+   "start": 30.32,
+   "end": 30.46
+  },
+  {
+   "w": "sur",
+   "start": 30.46,
+   "end": 30.58
+  },
+  {
+   "w": "son",
+   "start": 30.58,
+   "end": 30.7
+  },
+  {
+   "w": "chewing",
+   "start": 30.7,
+   "end": 30.84
+  },
+  {
+   "w": "-gum.",
+   "start": 30.84,
+   "end": 31.0
+  },
+  {
+   "w": "Jusqu",
+   "start": 31.18,
+   "end": 31.5
+  },
+  {
+   "w": "'au",
+   "start": 31.5,
+   "end": 31.58
+  },
+  {
+   "w": "jour",
+   "start": 31.58,
+   "end": 31.76
+  },
+  {
+   "w": "du",
+   "start": 31.76,
+   "end": 31.98
+  },
+  {
+   "w": "grand",
+   "start": 31.98,
+   "end": 32.28
+  },
+  {
+   "w": "coup",
+   "start": 32.28,
+   "end": 32.46
+  },
+  {
+   "w": "de",
+   "start": 32.46,
+   "end": 32.54
+  },
+  {
+   "w": "vent.",
+   "start": 32.54,
+   "end": 32.64
+  },
+  {
+   "w": "Le",
+   "start": 32.84,
+   "end": 32.94
+  },
+  {
+   "w": "vent",
+   "start": 32.94,
+   "end": 33.06
+  },
+  {
+   "w": "a",
+   "start": 33.06,
+   "end": 33.18
+  },
+  {
+   "w": "soufflé",
+   "start": 33.18,
+   "end": 33.44
+  },
+  {
+   "w": "si",
+   "start": 33.44,
+   "end": 33.7
+  },
+  {
+   "w": "fort",
+   "start": 33.7,
+   "end": 33.94
+  },
+  {
+   "w": "qu",
+   "start": 33.94,
+   "end": 34.18
+  },
+  {
+   "w": "'il",
+   "start": 34.18,
+   "end": 34.22
+  },
+  {
+   "w": "a",
+   "start": 34.22,
+   "end": 34.32
+  },
+  {
+   "w": "emporté",
+   "start": 34.32,
+   "end": 34.72
+  },
+  {
+   "w": "le",
+   "start": 34.72,
+   "end": 34.82
+  },
+  {
+   "w": "chat",
+   "start": 34.82,
+   "end": 34.98
+  },
+  {
+   "w": "de",
+   "start": 34.98,
+   "end": 35.06
+  },
+  {
+   "w": "la",
+   "start": 35.06,
+   "end": 35.14
+  },
+  {
+   "w": "boulangère",
+   "start": 35.14,
+   "end": 35.48
+  },
+  {
+   "w": "tout",
+   "start": 35.48,
+   "end": 35.8
+  },
+  {
+   "w": "en",
+   "start": 35.8,
+   "end": 36.0
+  },
+  {
+   "w": "haut",
+   "start": 36.0,
+   "end": 36.14
+  },
+  {
+   "w": "de",
+   "start": 36.14,
+   "end": 36.22
+  },
+  {
+   "w": "la",
+   "start": 36.22,
+   "end": 36.34
+  },
+  {
+   "w": "tour",
+   "start": 36.34,
+   "end": 36.46
+  },
+  {
+   "w": "de",
+   "start": 36.46,
+   "end": 36.56
+  },
+  {
+   "w": "l",
+   "start": 36.56,
+   "end": 36.64
+  },
+  {
+   "w": "'horloge.",
+   "start": 36.64,
+   "end": 36.94
+  },
+  {
+   "w": "Les",
+   "start": 37.1,
+   "end": 37.2
+  },
+  {
+   "w": "pompiers",
+   "start": 37.2,
+   "end": 37.48
+  },
+  {
+   "w": "ont",
+   "start": 37.48,
+   "end": 37.58
+  },
+  {
+   "w": "sorti",
+   "start": 37.58,
+   "end": 37.84
+  },
+  {
+   "w": "leur",
+   "start": 37.84,
+   "end": 37.98
+  },
+  {
+   "w": "échelle.",
+   "start": 37.98,
+   "end": 38.26
+  },
+  {
+   "w": "Trop",
+   "start": 38.48,
+   "end": 38.56
+  },
+  {
+   "w": "courte.",
+   "start": 38.56,
+   "end": 38.94
+  },
+  {
+   "w": "Le",
+   "start": 39.1,
+   "end": 39.18
+  },
+  {
+   "w": "facteur",
+   "start": 39.18,
+   "end": 39.46
+  },
+  {
+   "w": "a",
+   "start": 39.46,
+   "end": 39.58
+  },
+  {
+   "w": "essayé",
+   "start": 39.58,
+   "end": 39.84
+  },
+  {
+   "w": "de",
+   "start": 39.84,
+   "end": 39.94
+  },
+  {
+   "w": "rigoler.",
+   "start": 39.94,
+   "end": 40.2
+  },
+  {
+   "w": "Mais",
+   "start": 40.44,
+   "end": 40.54
+  },
+  {
+   "w": "sans",
+   "start": 40.54,
+   "end": 40.74
+  },
+  {
+   "w": "blague,",
+   "start": 40.74,
+   "end": 41.06
+  },
+  {
+   "w": "impossible.",
+   "start": 41.24,
+   "end": 41.58
+  },
+  {
+   "w": "Alors",
+   "start": 41.94,
+   "end": 42.08
+  },
+  {
+   "w": "j",
+   "start": 42.08,
+   "end": 42.26
+  },
+  {
+   "w": "'ai",
+   "start": 42.26,
+   "end": 42.3
+  },
+  {
+   "w": "enlevé",
+   "start": 42.3,
+   "end": 42.6
+  },
+  {
+   "w": "mon",
+   "start": 42.6,
+   "end": 42.74
+  },
+  {
+   "w": "pansement",
+   "start": 42.74,
+   "end": 43.12
+  },
+  {
+   "w": "et",
+   "start": 43.12,
+   "end": 43.36
+  },
+  {
+   "w": "j",
+   "start": 43.36,
+   "end": 43.46
+  },
+  {
+   "w": "'ai",
+   "start": 43.46,
+   "end": 43.48
+  },
+  {
+   "w": "raconté",
+   "start": 43.48,
+   "end": 43.82
+  },
+  {
+   "w": "ma",
+   "start": 43.82,
+   "end": 43.92
+  },
+  {
+   "w": "meilleure",
+   "start": 43.92,
+   "end": 44.38
+  },
+  {
+   "w": "blague",
+   "start": 44.38,
+   "end": 44.64
+  },
+  {
+   "w": "à",
+   "start": 44.64,
+   "end": 44.76
+  },
+  {
+   "w": "toute",
+   "start": 44.76,
+   "end": 44.94
+  },
+  {
+   "w": "la",
+   "start": 44.94,
+   "end": 45.12
+  },
+  {
+   "w": "ville.",
+   "start": 45.12,
+   "end": 45.28
+  },
+  {
+   "w": "Pourquoi",
+   "start": 45.46,
+   "end": 45.64
+  },
+  {
+   "w": "les",
+   "start": 45.64,
+   "end": 45.8
+  },
+  {
+   "w": "poissons",
+   "start": 45.8,
+   "end": 46.12
+  },
+  {
+   "w": "ne",
+   "start": 46.12,
+   "end": 46.22
+  },
+  {
+   "w": "jouent",
+   "start": 46.22,
+   "end": 46.38
+  },
+  {
+   "w": "jamais",
+   "start": 46.38,
+   "end": 46.56
+  },
+  {
+   "w": "au",
+   "start": 46.56,
+   "end": 46.76
+  },
+  {
+   "w": "tennis",
+   "start": 46.76,
+   "end": 46.92
+  },
+  {
+   "w": "?",
+   "start": 46.92,
+   "end": 47.18
+  },
+  {
+   "w": "Parce",
+   "start": 47.18,
+   "end": 47.32
+  },
+  {
+   "w": "qu",
+   "start": 47.32,
+   "end": 47.46
+  },
+  {
+   "w": "'ils",
+   "start": 47.46,
+   "end": 47.48
+  },
+  {
+   "w": "ont",
+   "start": 47.48,
+   "end": 47.62
+  },
+  {
+   "w": "peur",
+   "start": 47.62,
+   "end": 47.8
+  },
+  {
+   "w": "du",
+   "start": 47.8,
+   "end": 47.94
+  },
+  {
+   "w": "filet",
+   "start": 47.94,
+   "end": 48.24
+  },
+  {
+   "w": "!",
+   "start": 48.24,
+   "end": 48.44
+  },
+  {
+   "w": "Silence",
+   "start": 48.44,
+   "end": 48.72
+  },
+  {
+   "w": "!",
+   "start": 48.72,
+   "end": 49.12
+  },
+  {
+   "w": "Puis",
+   "start": 49.12,
+   "end": 49.26
+  },
+  {
+   "w": "la",
+   "start": 49.26,
+   "end": 49.4
+  },
+  {
+   "w": "boulangère",
+   "start": 49.4,
+   "end": 49.72
+  },
+  {
+   "w": "a",
+   "start": 49.72,
+   "end": 49.84
+  },
+  {
+   "w": "pouffé.",
+   "start": 49.84,
+   "end": 50.1
+  },
+  {
+   "w": "Puis",
+   "start": 50.24,
+   "end": 50.38
+  },
+  {
+   "w": "le",
+   "start": 50.38,
+   "end": 50.5
+  },
+  {
+   "w": "facteur.",
+   "start": 50.5,
+   "end": 50.88
+  },
+  {
+   "w": "Puis",
+   "start": 50.98,
+   "end": 51.14
+  },
+  {
+   "w": "toute",
+   "start": 51.14,
+   "end": 51.42
+  },
+  {
+   "w": "la",
+   "start": 51.42,
+   "end": 51.6
+  },
+  {
+   "w": "place.",
+   "start": 51.6,
+   "end": 51.84
+  },
+  {
+   "w": "Et",
+   "start": 51.84,
+   "end": 52.1
+  },
+  {
+   "w": "moi,",
+   "start": 52.1,
+   "end": 52.28
+  },
+  {
+   "w": "j",
+   "start": 52.46,
+   "end": 52.56
+  },
+  {
+   "w": "'ai",
+   "start": 52.56,
+   "end": 52.62
+  },
+  {
+   "w": "rigolé",
+   "start": 52.62,
+   "end": 52.88
+  },
+  {
+   "w": "tellement",
+   "start": 52.88,
+   "end": 53.16
+  },
+  {
+   "w": "fort",
+   "start": 53.16,
+   "end": 53.52
+  },
+  {
+   "w": "que",
+   "start": 53.52,
+   "end": 53.7
+  },
+  {
+   "w": "je",
+   "start": 53.7,
+   "end": 53.82
+  },
+  {
+   "w": "suis",
+   "start": 53.82,
+   "end": 53.94
+  },
+  {
+   "w": "devenu",
+   "start": 53.94,
+   "end": 54.26
+  },
+  {
+   "w": "plus",
+   "start": 54.26,
+   "end": 54.48
+  },
+  {
+   "w": "grand",
+   "start": 54.48,
+   "end": 54.72
+  },
+  {
+   "w": "que",
+   "start": 54.72,
+   "end": 54.82
+  },
+  {
+   "w": "la",
+   "start": 54.82,
+   "end": 54.94
+  },
+  {
+   "w": "tour.",
+   "start": 54.94,
+   "end": 55.12
+  },
+  {
+   "w": "J",
+   "start": 55.32,
+   "end": 55.4
+  },
+  {
+   "w": "'ai",
+   "start": 55.4,
+   "end": 55.48
+  },
+  {
+   "w": "attrapé",
+   "start": 55.48,
+   "end": 55.78
+  },
+  {
+   "w": "le",
+   "start": 55.78,
+   "end": 55.88
+  },
+  {
+   "w": "chat",
+   "start": 55.88,
+   "end": 56.04
+  },
+  {
+   "w": "du",
+   "start": 56.04,
+   "end": 56.18
+  },
+  {
+   "w": "bout",
+   "start": 56.18,
+   "end": 56.38
+  },
+  {
+   "w": "des",
+   "start": 56.38,
+   "end": 56.48
+  },
+  {
+   "w": "doigts,",
+   "start": 56.48,
+   "end": 56.88
+  },
+  {
+   "w": "et",
+   "start": 56.9,
+   "end": 56.94
+  },
+  {
+   "w": "je",
+   "start": 56.94,
+   "end": 57.04
+  },
+  {
+   "w": "l",
+   "start": 57.04,
+   "end": 57.08
+  },
+  {
+   "w": "'ai",
+   "start": 57.08,
+   "end": 57.14
+  },
+  {
+   "w": "posé",
+   "start": 57.14,
+   "end": 57.42
+  },
+  {
+   "w": "tout",
+   "start": 57.42,
+   "end": 57.6
+  },
+  {
+   "w": "doucement",
+   "start": 57.6,
+   "end": 57.96
+  },
+  {
+   "w": "dans",
+   "start": 57.96,
+   "end": 58.06
+  },
+  {
+   "w": "les",
+   "start": 58.06,
+   "end": 58.16
+  },
+  {
+   "w": "bras",
+   "start": 58.16,
+   "end": 58.28
+  },
+  {
+   "w": "de",
+   "start": 58.28,
+   "end": 58.38
+  },
+  {
+   "w": "la",
+   "start": 58.38,
+   "end": 58.48
+  },
+  {
+   "w": "boulangère.",
+   "start": 58.48,
+   "end": 58.88
+  },
+  {
+   "w": "Elle",
+   "start": 59.02,
+   "end": 59.12
+  },
+  {
+   "w": "a",
+   "start": 59.12,
+   "end": 59.24
+  },
+  {
+   "w": "tellement",
+   "start": 59.24,
+   "end": 59.5
+  },
+  {
+   "w": "ri",
+   "start": 59.5,
+   "end": 59.8
+  },
+  {
+   "w": "qu",
+   "start": 59.8,
+   "end": 59.98
+  },
+  {
+   "w": "'elle",
+   "start": 59.98,
+   "end": 60.06
+  },
+  {
+   "w": "a",
+   "start": 60.06,
+   "end": 60.18
+  },
+  {
+   "w": "enfin",
+   "start": 60.18,
+   "end": 60.5
+  },
+  {
+   "w": "vu",
+   "start": 60.5,
+   "end": 60.68
+  },
+  {
+   "w": "par",
+   "start": 60.68,
+   "end": 60.82
+  },
+  {
+   "w": "-dessus",
+   "start": 60.82,
+   "end": 61.0
+  },
+  {
+   "w": "son",
+   "start": 61.0,
+   "end": 61.16
+  },
+  {
+   "w": "comptoir.",
+   "start": 61.16,
+   "end": 61.5
+  },
+  {
+   "w": "Maintenant,",
+   "start": 61.68,
+   "end": 61.96
+  },
+  {
+   "w": "dans",
+   "start": 62.22,
+   "end": 62.28
+  },
+  {
+   "w": "cette",
+   "start": 62.28,
+   "end": 62.44
+  },
+  {
+   "w": "ville,",
+   "start": 62.44,
+   "end": 62.68
+  },
+  {
+   "w": "chaque",
+   "start": 62.94,
+   "end": 63.08
+  },
+  {
+   "w": "lundi",
+   "start": 63.08,
+   "end": 63.34
+  },
+  {
+   "w": "matin,",
+   "start": 63.34,
+   "end": 63.54
+  },
+  {
+   "w": "c",
+   "start": 63.84,
+   "end": 63.9
+  },
+  {
+   "w": "'est",
+   "start": 63.9,
+   "end": 63.96
+  },
+  {
+   "w": "moi",
+   "start": 63.96,
+   "end": 64.12
+  },
+  {
+   "w": "qui",
+   "start": 64.12,
+   "end": 64.28
+  },
+  {
+   "w": "raconte",
+   "start": 64.28,
+   "end": 64.56
+  },
+  {
+   "w": "la",
+   "start": 64.56,
+   "end": 64.68
+  },
+  {
+   "w": "blague",
+   "start": 64.68,
+   "end": 64.84
+  },
+  {
+   "w": "de",
+   "start": 64.84,
+   "end": 64.92
+  },
+  {
+   "w": "la",
+   "start": 64.92,
+   "end": 65.0
+  },
+  {
+   "w": "semaine.",
+   "start": 65.0,
+   "end": 65.2
+  },
+  {
+   "w": "Sur",
+   "start": 65.36,
+   "end": 65.54
+  },
+  {
+   "w": "la",
+   "start": 65.54,
+   "end": 65.66
+  },
+  {
+   "w": "place,",
+   "start": 65.66,
+   "end": 65.92
+  },
+  {
+   "w": "avec",
+   "start": 66.02,
+   "end": 66.2
+  },
+  {
+   "w": "un",
+   "start": 66.2,
+   "end": 66.34
+  },
+  {
+   "w": "méga",
+   "start": 66.34,
+   "end": 66.62
+  },
+  {
+   "w": "-phone.",
+   "start": 66.62,
+   "end": 66.78
+  },
+  {
+   "w": "Et",
+   "start": 66.94,
+   "end": 67.02
+  },
+  {
+   "w": "toi,",
+   "start": 67.02,
+   "end": 67.14
+  },
+  {
+   "w": "tu",
+   "start": 67.4,
+   "end": 67.46
+  },
+  {
+   "w": "préfères",
+   "start": 67.46,
+   "end": 67.74
+  },
+  {
+   "w": "grandir",
+   "start": 67.74,
+   "end": 68.06
+  },
+  {
+   "w": "quand",
+   "start": 68.06,
+   "end": 68.16
+  },
+  {
+   "w": "tu",
+   "start": 68.16,
+   "end": 68.28
+  },
+  {
+   "w": "rigoles,",
+   "start": 68.28,
+   "end": 68.64
+  },
+  {
+   "w": "ou",
+   "start": 68.84,
+   "end": 68.88
+  },
+  {
+   "w": "raptisser",
+   "start": 68.88,
+   "end": 69.32
+  },
+  {
+   "w": "quand",
+   "start": 69.32,
+   "end": 69.48
+  },
+  {
+   "w": "tu",
+   "start": 69.48,
+   "end": 69.6
+  },
+  {
+   "w": "pleures",
+   "start": 69.6,
+   "end": 69.9
+  },
+  {
+   "w": "?",
+   "start": 69.9,
+   "end": 70.0
+  },
+  {
+   "w": "Écris,",
+   "start": 70.0,
+   "end": 70.3
+  },
+  {
+   "w": "rire",
+   "start": 70.38,
+   "end": 70.74
+  },
+  {
+   "w": "ou",
+   "start": 70.74,
+   "end": 70.94
+  },
+  {
+   "w": "pleure",
+   "start": 70.94,
+   "end": 71.34
+  },
+  {
+   "w": "en",
+   "start": 71.34,
+   "end": 71.5
+  },
+  {
+   "w": "commentaire.",
+   "start": 71.5,
+   "end": 72.0
+  }
+ ]
+}
