@@ -1,0 +1,3 @@
+STYLE (demande utilisateur 29/12) : personnages EN BLOCS via lib/bloc.py (bloc(...)), pas toon.character().
+Référence : avatars cubiques, chemin rouge, bâtiments gris modernes, ville vivante.
+Héros Malik : nouvelle coiffure/tenue (pas la même que l'épisode précédent).
