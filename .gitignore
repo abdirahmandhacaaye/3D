@@ -4,3 +4,5 @@ __pycache__/
 episodes/*/test/
 episodes/*/frames/
 *.mp4
+episodes/*/post/
+episodes/aura1/son.wav
