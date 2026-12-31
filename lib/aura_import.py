@@ -1,3 +1,4 @@
+import os
 # Importe dans Blender un avatar exporté du nouvel outil (aura-reel) : hiérarchie des articulations,
 # formes, couleurs par sommet, et matières refaites en Blender (laine, peau, cheveux, cuir, bois...).
 import bpy, json, base64, math
@@ -48,7 +49,11 @@ def _node_mat(key, kind, color=None, use_vc=False):
     else:                 b.inputs['Roughness'].default_value = 0.6
     _MC[key] = m; return m
 
-WS = [3.2]
+WS = [3.2]; MAXI = [6000]
+def _is_colour(C):
+    # vraies couleurs (et pas des masques 0/1 utilisés par les calculs du moteur)
+    v = np.unique(np.round(C[:, :3], 2))
+    return len(v) > 6 and C[:, :3].max() <= 1.01
 KIND = {1: 'laine', 2: 'peau', 3: 'cheveux', 5: 'bois', 9: 'tissu', 21: 'autre', 23: 'tissu'}
 
 def _arr(s, dt): return np.frombuffer(base64.b64decode(s), dtype=dt)
@@ -57,13 +62,31 @@ def importe(path, name, loc=(0, 0, 0), rotz=0.0, scale=0.25, recolor=None):
     """Crée l'avatar. scale : le moteur mesure ~16 unités de haut, Blender ~4 (même taille que bloc()).
     recolor : dict {id de pièce: (r,g,b)} pour changer les couleurs d'une pièce. Renvoie {id: objet}."""
     import gzip
+    if not os.path.exists(path) and os.path.exists(path + '.gz'): path = path + '.gz'
     D = json.load(gzip.open(path) if path.endswith('.gz') else open(path))
     root = bpy.data.objects.new(name, None); bpy.context.scene.collection.objects.link(root)
     root.location = loc; root.rotation_euler = (math.pi / 2, 0, rotz); root.scale = (scale,) * 3
     O = {}
     for e in D:
         if 'pos' in e:
-            P = _arr(e['pos'], np.float32).reshape(-1, 3); I = _arr(e['idx'], np.uint32).reshape(-1, 3) if 'idx' in e else np.arange(len(P)).reshape(-1, 3)
+            P = _arr(e['pos'], np.float32).reshape(-1, 3); I = _arr(e['idx'], np.uint32).reshape(-1, 3) if 'idx' in e else np.arange(len(P) // 3 * 3).reshape(-1, 3)
+            Cv = _arr(e['col'], np.float32).reshape(-1, 4).copy() if 'col' in e else None
+            # copies (arbres, épis, pavés...) : on fusionne toutes les copies en une seule forme
+            Ms = None
+            if 'iattr' in e and all(k in e['iattr'] for k in ('i0', 'i1', 'i2', 'i3')):
+                rows = [_arr(e['iattr'][k][1], np.float32).reshape(-1, 4) for k in ('i0', 'i1', 'i2')]
+                rows.append(np.tile(np.float32([0, 0, 0, 1]), (len(rows[0]), 1)))
+                Ms = np.stack(rows, axis=1)          # i0..i2 = lignes de la matrice (translation en 4e colonne), i3 = données du moteur
+            elif 'inst' in e:
+                Ms = _arr(e['inst'], np.float32).reshape(-1, 4, 4).transpose(0, 2, 1)
+            if Ms is not None:
+                n = min(len(Ms), int(MAXI[0]))
+                Ms = Ms[np.linspace(0, len(Ms) - 1, n).astype(int)] if len(Ms) > n else Ms
+                Ph = np.c_[P, np.ones(len(P))]
+                P = np.concatenate([(Ph @ M.T)[:, :3] for M in Ms]).astype(np.float32)
+                I = np.concatenate([I + k * (len(Ph)) for k in range(len(Ms))])
+                if Cv is not None: Cv = np.tile(Cv, (len(Ms), 1))
+                e = dict(e); e.pop('nor', None)
             me = bpy.data.meshes.new('%s_%d' % (name, e['id']))
             me.vertices.add(len(P)); me.vertices.foreach_set('co', P.ravel())
             me.loops.add(I.size); me.loops.foreach_set('vertex_index', I.ravel().astype(np.int32))
@@ -74,9 +97,9 @@ def importe(path, name, loc=(0, 0, 0), rotz=0.0, scale=0.25, recolor=None):
                 Nn = _arr(e['nor'], np.float32).reshape(-1, 3)
                 try: me.normals_split_custom_set_from_vertices([tuple(v) for v in Nn])
                 except Exception: pass
-            M_ = e['mat']; vc = 'col' in e and 'VC' in M_['def'] and M_['M'] in (23, 3)
+            M_ = e['mat']; vc = Cv is not None and 'VC' in M_['def'] and (M_['M'] in (23, 3) or (M_['M'] in (21, 24, 25) and _is_colour(Cv)))
             if vc:
-                C = _arr(e['col'], np.float32).reshape(-1, 4).copy()
+                C = Cv
                 if M_['M'] != 3: C[:, 3] = 1
                 at = me.color_attributes.new('col', 'FLOAT_COLOR', 'POINT'); at.data.foreach_set('color', C.ravel())
             kind = KIND.get(M_['M'], 'autre'); col = tuple(M_['cA'] or (0.8, 0.8, 0.8))
