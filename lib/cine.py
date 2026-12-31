@@ -55,7 +55,7 @@ def render(D, last):
         ee.use_raytracing = True; ee.ray_tracing_options.resolution_scale = '2'
         ee.use_gtao = True; ee.fast_gi_method = 'GLOBAL_ILLUMINATION'
     sc.render.resolution_x = W; sc.render.resolution_y = int(W * 16 / 9); sc.render.fps = 30
-    sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'
+    sc.view_settings.view_transform = os.environ.get('VIEW', 'Standard'); sc.view_settings.look = os.environ.get('LOOK', 'None')
     sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 93
     sc.frame_start = 1; sc.frame_end = last
     frames = range(f0, f1 + 1)
