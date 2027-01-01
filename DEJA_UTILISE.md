@@ -30,3 +30,10 @@ pigeons, chat orange, croissant, sucette, mégaphone, couronne.
 ## Phrases déjà dites
 « Dans ma ville… », « Tout le monde… sauf moi », « Jusqu'au jour où… », « Moi, je charbonne »,
 « Pas moi », « Chut », « Pardon… », « Laissez-le dormir », « DEBOUT ! », « Abonne-toi ».
+
+## Vidéo longue n°1 (01/01/2027) : « Le clin d'œil interdit » (2 min 56, 16:9, Anime Impact)
+- Lieu : dojo au sommet d'une montagne dans les nuages, cascade. Règle : ne jamais cligner devant Maître Kôro (300 ans).
+- Personnages : Abdi (silhouette manga, manteau, écharpe), Maître Kôro (barbe blanche, chignon, bâton), élèves Rina / Bosco / Taïga, le corbeau endormi les yeux ouverts.
+- Gags : sourcils partis en vacances, étoiles, éternuement, le maître qui attendait qu'on lui montre comment cligner.
+- Formats utilisés : fiche perso, TOP 3, page manga, duel de regards, poussière au ralenti, BAN, boucle par mur de nuages.
+- Question de fin : « cligner ou tenir ? »
