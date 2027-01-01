@@ -6,6 +6,9 @@ Depuis le 01/01/2027 : on utilise SEULEMENT la skill Anime Impact (remotion/, st
 Toutes les anciennes skills sont supprimées : ne rien copier ni reprendre d'elles. Les vidéos déjà sur YouTube restent.
 Le héros n'est plus forcément Abdi : on peut le changer à chaque vidéo (Abdi seulement si l'utilisateur le demande).
 Toujours le filigrane @abdicity.3d.
+SON validé (01/01/2027) : voix « Nicolas - Narrator » (aQROLel5sQbj1vuIVi6B, eleven_v4, fr, réglages normaux),
+mixée FORTE avec episodes/clin/mix_final.sh (voix -11 LUFS, bruitages -31, musique -39). Bruitages : ElevenLabs
+sound-generation. Musique drôle libre de droits (Kevin MacLeod, CC BY 4.0 : le créditer dans la description).
 
 ## Règles (pouvoirs) déjà faites
 mentir (cheveux qui poussent, puer, lampadaires), rire (flotter, s'envoler, grandir), peur (rétrécir, disparaître),
