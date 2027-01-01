@@ -35,9 +35,10 @@ def build(voice, music, out):
     duck = 1 - 0.7 * np.clip(smooth(np.abs(vo), 0.15) / 0.06, 0, 1)   # et elle baisse encore quand on parle
     cut = smooth(np.where((t > 13.9) & (t < HIT + 0.6), 0.0, 1.0), 0.3)  # silence pendant le ralenti, retour après le choc
     m *= duck * cut * np.clip((L - t) / 1.2, 0, 1)
-    x = vo + 0.7 * fx + m; x = x / np.abs(x).max() * 0.89
-    with wave.open(out, 'wb') as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x * 32767).astype(np.int16).tobytes())
+    # chaque piste est enregistrée à part : le volume final est réglé sur la VOIX (ffmpeg, plus bas)
+    for part, x in [('voix', vo), ('bruits', fx), ('musique', m)]:
+        with wave.open(out.replace('.wav', f'_{part}.wav'), 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 # essai 3 : la voix devant, bien plus forte que la musique et les bruitages
-for voice, music, name in [('leo', 'Fluffing_a_Duck.mp3', 'essai3_Leo_plus_fort'), ('abdi1', 'Fluffing_a_Duck.mp3', 'essai3_ta_voix_Abdi1'), ('abdi2', 'Fluffing_a_Duck.mp3', 'essai3_ta_voix_Abdi2')]:
+for voice, music, name in [('abdi1', 'Fluffing_a_Duck.mp3', 'essai4_ta_voix_Abdi1'), ('abdi2', 'Fluffing_a_Duck.mp3', 'essai4_ta_voix_Abdi2')]:
     build(voice, music, name + '.wav')
