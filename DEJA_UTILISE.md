@@ -2,8 +2,10 @@
 
 Chaque nouvelle vidéo doit avoir une règle, un lieu, des métiers, des objets et des phrases NOUVEAUX.
 Avant d'écrire un script : relire cette liste. Après chaque vidéo : y ajouter tout ce qui a été utilisé.
-Ne prendre décors et personnages QUE dans le nouvel outil (aura-reel). Rien de l'ancien atelier, sauf
-la photo de profil, la bannière et les noms qui apparaissent déjà dans les vidéos (Abdi, Kit…).
+Depuis le 01/01/2027 : on utilise SEULEMENT la skill Anime Impact (remotion/, style manga, format long 16:9).
+Toutes les anciennes skills sont supprimées : ne rien copier ni reprendre d'elles. Les vidéos déjà sur YouTube restent.
+Le héros n'est plus forcément Abdi : on peut le changer à chaque vidéo (Abdi seulement si l'utilisateur le demande).
+Toujours le filigrane @abdicity.3d.
 
 ## Règles (pouvoirs) déjà faites
 mentir (cheveux qui poussent, puer, lampadaires), rire (flotter, s'envoler, grandir), peur (rétrécir, disparaître),

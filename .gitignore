@@ -10,3 +10,5 @@ assets_aura/raw/
 episodes/mer/ecoute_beat/
 episodes/*/chk/
 episodes/mer/son.wav
+episodes/clin/*avec_beat*
+episodes/clin/*.wav
