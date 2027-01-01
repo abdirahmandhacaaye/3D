@@ -14,8 +14,9 @@ def sfx(name, at, g):  # chaque bruitage est ramené à un même volume, puis do
     x = load(B + name + '.mp3'); put(fx, x / np.abs(x).max(), at, g)
 def build(voice, music, out):
     vo = np.zeros(N, np.float32)
+    end = 0
     for k, at in [(1, 0.1), (2, 4.2), (3, 8.5), (4, 11.2), (5, 26.5)]:
-        x = load(f'voix2/{voice}_{k}.mp3'); put(vo, x / np.abs(x).max() * 0.9, at)
+        x = load(f'voix2/{voice}_{k}.mp3'); at = max(at, end + 0.3); put(vo, x / np.abs(x).max() * 0.9, at); end = at + len(x) / SR
     x = load('voix2/maitre.mp3'); put(vo, x / np.abs(x).max() * 0.9, 22.3)
     global fx
     fx = np.zeros(N, np.float32)
@@ -30,12 +31,13 @@ def build(voice, music, out):
     sfx('ban', HIT, 1.0); sfx('explosion', HIT + 0.15, 0.6)
     sfx('chute', 19.0, 0.45); sfx('gong', 21.8, 0.35); sfx('ting', 27.8, 0.35)
     m = load('musique/' + music)[:N]; m = np.pad(m, (0, N - len(m)))
-    m = m / rms(m[:int(10 * SR)]) * 0.025                  # musique bien en dessous de la voix
-    duck = 1 - 0.5 * np.clip(smooth(np.abs(vo), 0.15) / 0.06, 0, 1)   # et elle baisse encore quand on parle
+    m = m / rms(m[:int(10 * SR)]) * 0.016                  # musique bien en dessous de la voix
+    duck = 1 - 0.7 * np.clip(smooth(np.abs(vo), 0.15) / 0.06, 0, 1)   # et elle baisse encore quand on parle
     cut = smooth(np.where((t > 13.9) & (t < HIT + 0.6), 0.0, 1.0), 0.3)  # silence pendant le ralenti, retour après le choc
     m *= duck * cut * np.clip((L - t) / 1.2, 0, 1)
-    x = vo + fx + m; x = x / np.abs(x).max() * 0.89
+    x = vo + 0.7 * fx + m; x = x / np.abs(x).max() * 0.89
     with wave.open(out, 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x * 32767).astype(np.int16).tobytes())
-for voice, music, name in [('leo', 'Fluffing_a_Duck.mp3', 'essai2_A_Leo'), ('tristan', 'Monkeys_Spinning_Monkeys.mp3', 'essai2_B_Tristan'), ('sarah', 'Sneaky_Snitch.mp3', 'essai2_C_Sarah')]:
+# essai 3 : la voix devant, bien plus forte que la musique et les bruitages
+for voice, music, name in [('leo', 'Fluffing_a_Duck.mp3', 'essai3_Leo_plus_fort'), ('abdi1', 'Fluffing_a_Duck.mp3', 'essai3_ta_voix_Abdi1'), ('abdi2', 'Fluffing_a_Duck.mp3', 'essai3_ta_voix_Abdi2')]:
     build(voice, music, name + '.wav')
