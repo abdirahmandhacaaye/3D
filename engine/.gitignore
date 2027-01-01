@@ -1,0 +1,5 @@
+videos/*/out/
+*.wav
+*.mp3
+tests/*.png
+node_modules/
