@@ -1,12 +1,9 @@
 import React from 'react';
 import {Composition} from 'remotion';
-import {MyVideo as Anime, BEATS as AI_BEATS} from './anime-impact/MyVideo';
-import {Verif} from './anime-impact/Verif';
-import {Episode as Clin, BEATS as CLIN_BEATS} from './anime-impact/clin/Episode';
+import {Video as Fantasy} from './fantasy-realm-3d/Video';
+import {DURATION_SEC as FR_SEC, FPS as FR_FPS} from './fantasy-realm-3d/config';
 export const RemotionRoot: React.FC = () => (
   <>
-    <Composition id="AnimeImpact" component={Anime} durationInFrames={Math.round(AI_BEATS.reduce((a, b) => a + b.sec, 0) * 50)} fps={50} width={1920} height={1080} defaultProps={{webcam: false}} />
-    <Composition id="Verif" component={Verif} durationInFrames={500} fps={50} width={1920} height={1080} defaultProps={{k: 0}} />
-    <Composition id="Clin" component={Clin} durationInFrames={Math.round(CLIN_BEATS.reduce((a, b) => a + b.sec, 0) * 50)} fps={50} width={1920} height={1080} />
+    <Composition id="Fantasy" component={Fantasy} durationInFrames={Math.round(FR_SEC * FR_FPS)} fps={FR_FPS} width={1920} height={1080} defaultProps={{webcam: false}} />
   </>
 );

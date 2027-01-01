@@ -1,3 +1,6 @@
+> **RÈGLE (01/01/2027, soir) : on utilise UNIQUEMENT le skill 6 « Fantasy Realm 3D » (remotion/skills/fantasy-realm-3d).
+> Anime Impact et toutes les autres skills sont effacées : ne rien en reprendre. Les vidéos déjà faites restent.**
+
 # Déjà utilisé : ne plus jamais réutiliser (demande de l'utilisateur, 30/12/2026)
 
 Chaque nouvelle vidéo doit avoir une règle, un lieu, des métiers, des objets et des phrases NOUVEAUX.
