@@ -17,15 +17,19 @@ PI = math.pi
 os.environ.setdefault('VIEW', 'AgX'); os.environ.setdefault('LOOK', 'AgX - Punchy')
 sc = bpy.context.scene
 PH = os.path.join(R, 'assets_aura', 'polyhaven')
-END = 30.0; LASTF = F(END) - 1
-HIT = 17.0
+END = 31.0; LASTF = F(END) - 1
+HIT = 17.0          # en temps de conception (g) ; dans la vidéo : 17,6 s
+# temps de la vidéo (calé sur la voix de Nicolas) -> temps de conception de la scène
+GP = [(0, 0), (4.2, 3.0), (6.0, 5.2), (7.8, 7.2), (10.4, 10.0), (12.6, 12.0), (13.9, 13.3), (14.6, 14.0), (17.5, 16.9),
+      (19.6, 19.0), (21.5, 21.0), (24.2, 24.0), (27.2, 27.0), (30.0, 29.0), (31.0, 30.0)]
+def g(tv): return float(np.interp(tv, [a for a, b in GP], [b for a, b in GP]))
 
 def ss(a, b, x):
     u = min(1.0, max(0.0, (x - a) / (b - a))); return u * u * (3 - 2 * u)
 def mix(a, b, u): return a + (b - a) * u
 
 # ------------------------------------------------------------------ temps du monde (ralenti : élan, flottement, claquement)
-_TT = np.arange(0, END + 1, 1 / 300.0)
+_TT = np.arange(0, END + 2, 1 / 300.0)
 def _speed(t):
     if 13.75 <= t < 14.0: return 1.4
     if 14.0 <= t < 16.65: return 0.16
@@ -194,7 +198,7 @@ for i in range(6):
         box('mw%d_%d' % (i, s_), (1.5, 0.55, 0.05), (s_ * 0.75, 0, 0), GG, wj, bevel=0.02)
         box('mwt%d_%d' % (i, s_), (0.45, 0.4, 0.06), (s_ * 1.4, 0.05, 0), GK, wj, bevel=0.02)
         wings.append((wj, s_))
-    GULL.append((e, wings, RND.uniform(0, 2 * PI), RND.uniform(5, 9), RND.uniform(9, 13), RND.uniform(-6, 6), RND.uniform(18, 30)))
+    GULL.append((e, wings, RND.uniform(0, 2 * PI), RND.uniform(5, 9), RND.uniform(11.5, 15), RND.uniform(-6, 6), RND.uniform(18, 30)))
 
 # ------------------------------------------------------------------ bateaux au loin
 BOATS = []
@@ -264,7 +268,7 @@ def ss_np(a, b, x):
 
 # ------------------------------------------------------------------ chaque image
 def upd(scene, *_):
-    t = (scene.frame_current - 1) / 30.0; u = tw(t)
+    tv = (scene.frame_current - 1) / 30.0; t = g(tv); u = tw(t)
     # mer
     z = sea_h(t)
     co = np.c_[MX, MY, z].astype(np.float32); MER.data.vertices.foreach_set('co', co.ravel())
@@ -288,7 +292,7 @@ def upd(scene, *_):
     for ld in LIDS:
         if 'sz0' not in ld: ld['sz0'] = ld.scale.z
         ld.scale.z = ld['sz0'] * (2.4 if bl else (1.0 - 0.55 * open_))
-    talk = (24.35 < t < 24.85) or (27.0 < t < 28.8)
+    talk = (24.8 < tv < 25.55) or (27.4 < tv < 29.9)
     if 'sz0' not in MOUTH: MOUTH['sz0'] = MOUTH.scale.z
     MOUTH.scale.z = MOUTH['sz0'] * (1 + 3.5 * abs(math.sin(t * 22)) if talk else (1.8 if 16.6 < t < 17.05 else 1.0))
     # goutte dans la soupe
@@ -300,7 +304,7 @@ def upd(scene, *_):
     hp = ABDI_ROOT + Vector((0, -1.0, 2.0))
     for i, b in enumerate(BLOW):
         s_ = t - 16.62 - i * 0.025
-        if 0 < s_ < 0.6: b.location = hp + Vector((0.15 * math.sin(i * 2.1), -0.4 - 3.0 * s_, 0.1 * math.cos(i * 1.7))); b.scale = (1, 3, 1)
+        if 0 < s_ < 0.6: b.location = hp + Vector((0.15 * math.sin(i * 2.1), -0.4 - 3.0 * s_, 0.1 * math.cos(i * 1.7))); b.scale = (0.05, 0.16, 0.05)
         else: b.location = (0, 0, -50)
     # jet-ski + géant
     jp = jpos(u); jn = jpos(u + 0.05); d = (jn - jp)
@@ -308,14 +312,14 @@ def upd(scene, *_):
     JS['yaw'] = yaw
     fall = ss(HIT + 0.1, HIT + 0.65, t)
     jz = mix(0.1 + 0.25 * math.sin(u * 6), bed(np.array([jp.x]), np.array([jp.y]))[0] + 0.05, fall)
-    JS.location = (jp.x, jp.y, jz); JS.rotation_euler = (0.08 * math.sin(u * 5) * (1 - fall), 0.12 * math.sin(u * 3.3) * (1 - fall) + 0.35 * fall, yaw if t < HIT else JS.get('yaw_h', yaw))
+    JS.location = (jp.x, jp.y, jz); JS.rotation_euler = (0.08 * math.sin(u * 5) * (1 - fall), 0.12 * math.sin(u * 3.3) * (1 - fall) + 0.15 * fall, yaw if t < HIT else JS.get('yaw_h', yaw))
     if t < HIT: JS['yaw_h'] = yaw
     if t >= HIT: JS.rotation_euler[2] = mix(JS['yaw_h'], 0.0, ss(HIT, HIT + 0.6, t))
     if 'hid0' not in JS: JS['hid0'] = [o.name for o in JS.children_recursive if o.type == 'MESH' and o.hide_render]
     for o in JS.children_recursive:
         if o.type == 'MESH' and o.name not in JS['hid0']: o.hide_render = t > 26.5
     if 'sz0' not in GMOUTH: GMOUTH['sz0'] = GMOUTH.scale.z
-    GMOUTH.scale.z = GMOUTH['sz0'] * (1 + 2.5 * abs(math.sin(t * 18)) if 21.0 < t < 22.3 else (2.2 if HIT < t < 20 else 1.0))
+    GMOUTH.scale.z = GMOUTH['sz0'] * (1 + 2.5 * abs(math.sin(t * 18)) if 21.8 < tv < 22.7 else (2.2 if HIT < t < 20 else 1.0))
     # embruns derrière le jet-ski
     for i, s in enumerate(SPRAY):
         tb = u - (i % 35) * 0.04
@@ -328,9 +332,9 @@ def upd(scene, *_):
             s.location = (side * (4.5 + 0.03 * y0 + 0.6 + 3 * age), y0, min(8.0, 0.6 * y0) + 9 * age - 12 * age * age)
         else: s.location = (0, 0, -50)
     # mouettes : volent, puis s'arrêtent net en l'air (4,4 s) jusqu'au grand moment
-    frz = 4.4 < t < HIT
+    frz = 4.55 < t < HIT
     for e, wings, ph, rr, hz, cx, cy in GULL:
-        uu = min(u, 4.4) if frz else u
+        uu = min(u, 4.55) if frz else u
         a = ph + uu * 0.35
         e.location = (cx + rr * math.cos(a), cy + rr * math.sin(a), hz + 0.4 * math.sin(uu * 2 + ph))
         if t > HIT: e.location = (e.location[0] + (t - HIT) * 6 * math.cos(ph), e.location[1] + (t - HIT) * 8, e.location[2] + (t - HIT) * 3)
@@ -339,12 +343,12 @@ def upd(scene, *_):
         for wj, s_ in wings: wj.rotation_euler = (0, s_ * fl, 0)
     # bateaux : avancent, puis moteur coupé (5,9 s) ; fumée qui s'arrête
     for e, x, y, puffs, ph in BOATS:
-        uu = min(u, 5.9)
+        uu = min(u, 6.4)
         e.location = (x + 1.2 * uu, y, 0.15 * math.sin(u * 1.3 + ph))
         e.rotation_euler = (0.03 * math.sin(u * 1.1 + ph), 0.02 * math.sin(u * 0.9), 0)
         for k, p in enumerate(puffs):
             age = (u * 0.8 + k * 0.2) % 1.0
-            p.location = (-3.2 - age * 2, 0, 1.5 + age * 3) if u < 5.9 else (0, 0, -50); p.scale = (0.5 + age,) * 3
+            p.location = (-3.2 - age * 2, 0, 1.5 + age * 3) if u < 6.4 else (0, 0, -50); p.scale = (0.5 + age,) * 3
     # poissons sur le sable du couloir
     for e, x, y, ph in FISH:
         if parting(t) > 0.5 and t > HIT + 0.3:
@@ -368,19 +372,19 @@ sc.frame_set(1); bpy.context.view_layer.update()
 HEAD = A[5].matrix_world @ (sum((Vector(c) for c in A[5].bound_box), Vector()) / 8)
 BOWL = A[51].matrix_world @ (sum((Vector(c) for c in A[51].bound_box), Vector()) / 8)
 print('HEAD', HEAD, 'BOWL', BOWL)
-shot('s1_regle', 0.0, 3.0, 35, ((0.7, -7.2, 2.3), (0, 1, 2.3)), ((0.55, -6.2, 2.35), (0, 1, 2.35)))
-shot('s2_mouettes', 3.0, 5.2, 26, ((2.5, -5, 1.4), (-1, 18, 10)), ((2.2, -4.3, 1.5), (-1.5, 18, 10.5)))
-shot('s3_bateaux', 5.2, 7.2, 75, ((2.5, -8, 3.0), (11, 42, 2.2)), ((2.4, -7.5, 3.0), (12, 42, 2.3)))
-shot('s4_miroir', 7.2, 10.0, 24, ((-10, -15, 1.3), (0, 18, 2.5)), ((-8.8, -13.4, 1.5), (0, 18, 2.6)))
-shot('s5_geant', 10.0, 12.0, 32, ((-3, 17, 1.4), (-52, 62, 5)), ((-3.4, 16.4, 1.4), (-16, 28, 6)))
-shot('s6_vroum', 12.0, 13.3, 26, ((-2.6, -3.2, 3.2), (0.5, 14, 2.5)), ((-2.2, -2.6, 3.3), (0.5, 14, 2.6)), crash=0.7)
-shot('s7_goutte', 13.3, 14.0, 55, ((BOWL.x + 0.4, BOWL.y - 2.6, BOWL.z + 1.3), BOWL), ((BOWL.x + 0.35, BOWL.y - 2.3, BOWL.z + 1.2), BOWL))
-shot('s8_ralenti', 14.0, 16.9, 40, ((0.4, -4.3, HEAD.z + 0.2), HEAD), ((0.3, -3.5, HEAD.z + 0.15), HEAD))
-shot('s9_mer', 16.9, 19.0, 22, ((0, -7.5, 1.0), (0, 18, 4.5)), ((0, -10.5, 1.2), (0, 18, 4.8)), shake=0.25)
-shot('s10_couloir', 19.0, 21.0, 22, ((3.2, 8.0, 0.4), (1, 23, 3.5)), ((2.8, 9.0, 0.4), (1, 23, 3.7)))
-shot('s11_bonap', 21.0, 24.0, 30, ((2.2, 7.0, 3.4), (1, 23, 8.3)), ((2.1, 8.0, 3.5), (1, 23, 8.4)))
-shot('s12_merci', 24.0, 27.0, 38, ((-1.4, -6.4, 2.2), (0, 1, 2.6)), ((-1.2, -5.7, 2.25), (0, 1, 2.6)))
-shot('s13_question', 27.0, 29.0, 38, ((0.35, -4.4, HEAD.z), HEAD), ((0.3, -3.7, HEAD.z), HEAD))
-shot('s14_boucle', 29.0, 30.0, 35, ((0.85, -8.2, 2.25), (0, 1, 2.25)), ((0.7, -7.2, 2.3), (0, 1, 2.3)))
+shot('s1_regle', 0.0, 4.2, 35, ((0.7, -7.2, 2.3), (0, 1, 2.3)), ((0.55, -6.2, 2.35), (0, 1, 2.35)))
+shot('s2_mouettes', 4.2, 6.0, 26, ((2.5, -5, 1.4), (-1, 18, 10)), ((2.2, -4.3, 1.5), (-1.5, 18, 10.5)))
+shot('s3_bateaux', 6.0, 7.8, 75, ((2.5, -8, 3.0), (11, 42, 2.2)), ((2.4, -7.5, 3.0), (12, 42, 2.3)))
+shot('s4_miroir', 7.8, 10.4, 24, ((-10, -15, 1.3), (0, 18, 2.5)), ((-8.8, -13.4, 1.5), (0, 18, 2.6)))
+shot('s5_geant', 10.4, 12.6, 32, ((-3, 17, 1.4), (-52, 62, 5)), ((-3.4, 16.4, 1.4), (-16, 28, 6)))
+shot('s6_vroum', 12.6, 13.9, 26, ((-2.6, -3.2, 3.2), (0.5, 14, 2.5)), ((-2.2, -2.6, 3.3), (0.5, 14, 2.6)), crash=0.7)
+shot('s7_goutte', 13.9, 14.6, 55, ((BOWL.x + 0.4, BOWL.y - 2.6, BOWL.z + 1.3), BOWL), ((BOWL.x + 0.35, BOWL.y - 2.3, BOWL.z + 1.2), BOWL))
+shot('s8_ralenti', 14.6, 17.5, 40, ((0.4, -4.3, HEAD.z + 0.2), HEAD), ((0.3, -3.5, HEAD.z + 0.15), HEAD))
+shot('s9_mer', 17.5, 19.6, 22, ((0, -7.5, 1.0), (0, 18, 4.5)), ((0, -10.5, 1.2), (0, 18, 4.8)), shake=0.25)
+shot('s10_couloir', 19.6, 21.5, 22, ((3.2, 8.0, 0.4), (1, 23, 3.5)), ((2.8, 9.0, 0.4), (1, 23, 3.7)))
+shot('s11_bonap', 21.5, 24.2, 30, ((2.4, 4.5, 4.2), (1, 23, 8.6)), ((2.3, 5.5, 4.3), (1, 23, 8.7)))
+shot('s12_merci', 24.2, 27.2, 38, ((-1.4, -6.4, 2.2), (0, 1, 2.6)), ((-1.2, -5.7, 2.25), (0, 1, 2.6)))
+shot('s13_question', 27.2, 30.0, 38, ((0.35, -4.4, HEAD.z), HEAD), ((0.3, -3.7, HEAD.z), HEAD))
+shot('s14_boucle', 30.0, 31.0, 35, ((0.85, -8.2, 2.25), (0, 1, 2.25)), ((0.7, -7.2, 2.3), (0, 1, 2.3)))
 
 render(D, LASTF)
