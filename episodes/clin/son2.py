@@ -40,5 +40,5 @@ def build(voice, music, out):
         with wave.open(out.replace('.wav', f'_{part}.wav'), 'wb') as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 # essai 3 : la voix devant, bien plus forte que la musique et les bruitages
-for voice, music, name in [('abdi1', 'Fluffing_a_Duck.mp3', 'essai4_ta_voix_Abdi1'), ('abdi2', 'Fluffing_a_Duck.mp3', 'essai4_ta_voix_Abdi2')]:
+for voice, music, name in [('nicolas', 'Fluffing_a_Duck.mp3', 'essai6_1_Nicolas'), ('guillaume', 'Fluffing_a_Duck.mp3', 'essai6_2_Guillaume')]:
     build(voice, music, name + '.wav')
