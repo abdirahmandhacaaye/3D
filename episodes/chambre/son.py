@@ -22,7 +22,7 @@ for s in EP['sfx']:
 # vent léger tout du long, sauf pendant la tension
 t = np.arange(N) / SR
 # musique drôle en boucle, coupée pendant la tension (face-à-face -> BAN), reprise après
-m = load('../clin/musique/Monkeys_Spinning_Monkeys.mp3')
+m = load('musique/Monkeys_Spinning_Monkeys.mp3')
 m = np.tile(m, N // len(m) + 1)[:N]
 env = np.ones(N)
 for a, b in [(st['night'], st['coupable'] + 0.8)]:

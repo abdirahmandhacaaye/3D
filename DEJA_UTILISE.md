@@ -10,7 +10,7 @@ Toutes les anciennes skills sont supprimées : ne rien copier ni reprendre d'ell
 Le héros n'est plus forcément Abdi : on peut le changer à chaque vidéo (Abdi seulement si l'utilisateur le demande).
 Toujours le filigrane @abdicity.3d.
 SON validé (01/01/2027) : voix « Nicolas - Narrator » (aQROLel5sQbj1vuIVi6B, eleven_v4, fr, réglages normaux),
-mixée FORTE avec episodes/clin/mix_final.sh (voix -11 LUFS, bruitages -31, musique -39). Bruitages : ElevenLabs
+mixée FORTE avec episodes/chambre/mix_final.sh (voix -11 LUFS, bruitages -31, musique -39). Bruitages : ElevenLabs
 sound-generation. Musique drôle libre de droits (Kevin MacLeod, CC BY 4.0 : le créditer dans la description).
 
 ## Règles (pouvoirs) déjà faites
@@ -34,9 +34,3 @@ pigeons, chat orange, croissant, sucette, mégaphone, couronne.
 « Dans ma ville… », « Tout le monde… sauf moi », « Jusqu'au jour où… », « Moi, je charbonne »,
 « Pas moi », « Chut », « Pardon… », « Laissez-le dormir », « DEBOUT ! », « Abonne-toi ».
 
-## Vidéo longue n°1 (01/01/2027) : « Le clin d'œil interdit » (2 min 56, 16:9, Anime Impact)
-- Lieu : dojo au sommet d'une montagne dans les nuages, cascade. Règle : ne jamais cligner devant Maître Kôro (300 ans).
-- Personnages : Abdi (silhouette manga, manteau, écharpe), Maître Kôro (barbe blanche, chignon, bâton), élèves Rina / Bosco / Taïga, le corbeau endormi les yeux ouverts.
-- Gags : sourcils partis en vacances, étoiles, éternuement, le maître qui attendait qu'on lui montre comment cligner.
-- Formats utilisés : fiche perso, TOP 3, page manga, duel de regards, poussière au ralenti, BAN, boucle par mur de nuages.
-- Question de fin : « cligner ou tenir ? »
