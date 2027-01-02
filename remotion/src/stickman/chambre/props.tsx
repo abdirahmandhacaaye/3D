@@ -4,6 +4,24 @@ import {ellipse, type P, rect} from '../kit/boil';
 import {Ink} from '../kit/Ink';
 import {C, LW, MARKER} from '../kit/theme';
 
+
+// ---------------------------------------------------------------- couleurs (palette douce de dessin animé)
+export const PAINT = {on: true};
+export const PAL: Record<string, string> = {
+  mur: '#DCEEF8', sol: '#EDC993', vitre: '#C4E6FF', rg: '#8FD9C0', rd: '#8FD9C0', tete: '#D9A066', cadre: '#D9A066', mat: '#FFFFFF',
+  oreiller: '#FFFFFF', drap: '#FF8A7A', plac: '#F6C453', porte: '#F6C453', plateau: '#D9A066', abat: '#FFE07A', p1: '#FFE07A', p2: '#8FD9C0',
+  horloge: '#FFFFFF', auto: '#FF8A7A', r1: '#141414', r2: '#141414', ballon: '#6FB7FF', coupe: '#FFD35C', tapis: '#A8E6CF', pot: '#E9896A',
+  pa: '#C3B1F2', chat: '#F4A259', tshirt: '#6FB7FF', pants: '#B9A6F0', book: '#FF8A7A', ball: '#FFFFFF', box: '#D9A066', cam: '#FFFFFF', feuille: '#4CAF6A',
+};
+const hx = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+/** La couleur d'un élément (la nuit, elle est assombrie vers le bleu nuit). */
+export const paint = (key: string, fallback: string, night = false) => {
+  if (!PAINT.on || !PAL[key]) return fallback;
+  if (!night) return PAL[key];
+  const a = hx(PAL[key]), b = hx('#1C2238');
+  return '#' + a.map((v, i) => Math.round(v * 0.16 + b[i] * 0.84).toString(16).padStart(2, '0')).join('');
+};
+
 export const G = 930; // ligne du sol (chevilles)
 export const MS = 1.1; // échelle de Momo dans la chambre
 export const NIGHT = '#1C2238';
@@ -16,14 +34,14 @@ export const At: React.FC<{x: number; y: number; r?: number; k?: number; o?: num
 );
 
 export const Tshirt: React.FC<Pr> = ({seed, ink = C.ink, fill = C.paper}) => (
-  <Ink pts={[[-22, -30], [-48, -14], [-38, 2], [-26, -4], [-26, 34], [26, 34], [26, -4], [38, 2], [48, -14], [22, -30], [10, -24], [-10, -24]]} closed seed={seed} color={ink} fill={fill} w={LW * 0.7} step={22} />
+  <Ink pts={[[-22, -30], [-48, -14], [-38, 2], [-26, -4], [-26, 34], [26, 34], [26, -4], [38, 2], [48, -14], [22, -30], [10, -24], [-10, -24]]} closed seed={seed} color={ink} fill={paint('tshirt', fill, ink !== C.ink)} w={LW * 0.7} step={22} />
 );
 export const Sock: React.FC<Pr & {red?: boolean}> = ({seed, ink = C.ink, red}) => (
   <Ink pts={[[-8, -34], [8, -34], [8, 6], [28, 8], [30, 20], [-6, 20], [-10, 10]]} closed seed={seed} color={ink} fill={red ? C.red : undefined} w={LW * 0.7} step={16} />
 );
 export const Book: React.FC<Pr> = ({seed, ink = C.ink, fill = C.paper}) => (
   <g>
-    <Ink pts={rect(-34, -12, 68, 24)} closed seed={seed} color={ink} fill={fill} w={LW * 0.7} step={24} />
+    <Ink pts={rect(-34, -12, 68, 24)} closed seed={seed} color={ink} fill={paint('book', fill, ink !== C.ink)} w={LW * 0.7} step={24} />
     <Ink pts={[[-22, -12], [-22, 12]]} seed={`${seed}.d`} color={ink} w={LW * 0.5} step={30} />
   </g>
 );
@@ -34,7 +52,7 @@ export const Ball: React.FC<Pr> = ({seed, ink = C.ink, fill = C.paper}) => (
   </g>
 );
 export const Pants: React.FC<Pr> = ({seed, ink = C.ink, fill = C.paper}) => (
-  <Ink pts={[[-24, -30], [24, -30], [28, 34], [8, 34], [0, -6], [-8, 34], [-28, 34]]} closed seed={seed} color={ink} fill={fill} w={LW * 0.7} step={20} />
+  <Ink pts={[[-24, -30], [24, -30], [28, 34], [8, 34], [0, -6], [-8, 34], [-28, 34]]} closed seed={seed} color={ink} fill={paint('pants', fill, ink !== C.ink)} w={LW * 0.7} step={20} />
 );
 
 /** Ce qui traîne : [type, x, y, rotation]. */
@@ -60,7 +78,7 @@ export const Room: React.FC<{mess?: number; ink?: string; fill?: string; door?: 
 }) => {
   const w = LW * 0.9;
   const L = (pts: P[], seed: string, o: {closed?: boolean; f?: string; ww?: number; smooth?: boolean} = {}) => (
-    <Ink pts={pts} seed={`rm.${seed}`} closed={o.closed} smooth={o.smooth} color={ink} fill={o.f} w={o.ww ?? w} step={40} />
+    <Ink pts={pts} seed={`rm.${seed}`} closed={o.closed} smooth={o.smooth} color={ink} fill={o.f === fill ? paint(seed, fill, ink !== C.ink) : o.f} w={o.ww ?? w} step={40} />
   );
   const chaos = mess > 0.5;
   return (
@@ -134,7 +152,7 @@ export const Chair: React.FC<{x: number; k?: number; y?: number; ink?: string; f
 /** Le panier à linge ; tip 0..1 = renversé. */
 export const Basket: React.FC<{x: number; tip?: number; ink?: string; fill?: string}> = ({x, tip = 0, ink = C.ink, fill = C.paper}) => (
   <At x={x} y={G + 10} r={-80 * tip}>
-    <Ink pts={[[-50, -110], [50, -110], [40, 0], [-40, 0]]} closed seed="pa" color={ink} fill={fill} w={LW * 0.8} step={30} />
+    <Ink pts={[[-50, -110], [50, -110], [40, 0], [-40, 0]]} closed seed="pa" color={ink} fill={paint('pa', fill, ink !== C.ink)} w={LW * 0.8} step={30} />
     {[-24, 0, 24].map((d, i) => <Ink key={i} pts={[[d * 1.15, -100], [d, -10]]} seed={`pa.${i}`} color={ink} w={LW * 0.5} step={40} />)}
     {tip < 0.5 ? <At x={0} y={-112}><Tshirt seed="pa.t" ink={ink} fill={fill} /></At> : null}
   </At>
@@ -154,12 +172,12 @@ export const Cat: React.FC<{x: number; y: number; k?: number; f?: 1 | -1; t: num
     <At x={x} y={y} k={k}>
       <g transform={`scale(${f} 1)`}>
         <Ink pts={[[-50, -4], [-96, -10], [-110 + tail * 0.3, -60], [-96 + tail, -100]]} smooth seed="cat.tail" color={ink} w={w} step={20} />
-        <Ink pts={ellipse(-6, -52, 52, 50, 28)} closed smooth seed="cat.body" color={ink} fill={fill} w={w} step={24} />
+        <Ink pts={ellipse(-6, -52, 52, 50, 28)} closed smooth seed="cat.body" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={24} />
         <Ink pts={[[10, -4], [14 + paw * 30, -40 * paw - 4]]} seed="cat.paw" color={ink} w={w} step={20} />
         <Ink pts={[[-20, -4], [-18, -10]]} seed="cat.paw2" color={ink} w={w} step={20} />
-        <Ink pts={ellipse(22, -130, 44, 38, 26)} closed smooth seed="cat.head" color={ink} fill={fill} w={w} step={20} />
-        <Ink pts={[[-10, -152], [-6, -196], [16, -166]]} closed seed="cat.earA" color={ink} fill={fill} w={w} step={20} />
-        <Ink pts={[[32, -166], [54, -194], [60, -148]]} closed seed="cat.earB" color={ink} fill={fill} w={w} step={20} />
+        <Ink pts={ellipse(22, -130, 44, 38, 26)} closed smooth seed="cat.head" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={20} />
+        <Ink pts={[[-10, -152], [-6, -196], [16, -166]]} closed seed="cat.earA" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={20} />
+        <Ink pts={[[32, -166], [54, -194], [60, -148]]} closed seed="cat.earB" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={20} />
         {E(12)}
         {E(42)}
         <Ink pts={[[24, -118], [28, -114], [32, -118]]} seed="cat.nose" color={ink} w={w * 0.6} step={6} />
@@ -188,7 +206,7 @@ export const Cam: React.FC<{x: number; y: number; t: number; ink?: string; fill?
 /** La boîte de rangement. */
 export const Box: React.FC<{x: number; y: number; ink?: string; fill?: string}> = ({x, y, ink = C.ink, fill = C.paper}) => (
   <At x={x} y={y}>
-    <Ink pts={rect(-90, -110, 180, 110)} closed seed="box" color={ink} fill={fill} w={LW * 0.9} step={30} />
+    <Ink pts={rect(-90, -110, 180, 110)} closed seed="box" color={ink} fill={paint('box', fill, ink !== C.ink)} w={LW * 0.9} step={30} />
     <Ink pts={[[-90, -110], [-120, -150], [-60, -150], [-40, -110]]} seed="box.f1" color={ink} w={LW * 0.8} step={30} />
     <Ink pts={[[90, -110], [120, -150], [60, -150], [40, -110]]} seed="box.f2" color={ink} w={LW * 0.8} step={30} />
   </At>
@@ -199,7 +217,7 @@ export const Box: React.FC<{x: number; y: number; ink?: string; fill?: string}> 
 export const Decor: React.FC<{t: number; ink?: string; fill?: string; night?: boolean; hour?: number}> = ({t, ink = C.ink, fill = C.paper, night, hour}) => {
   const w = LW * 0.8;
   const L = (pts: P[], seed: string, o: {closed?: boolean; f?: string; ww?: number; smooth?: boolean} = {}) => (
-    <Ink pts={pts} seed={`dc.${seed}`} closed={o.closed} smooth={o.smooth} color={ink} fill={o.f} w={o.ww ?? w} step={36} />
+    <Ink pts={pts} seed={`dc.${seed}`} closed={o.closed} smooth={o.smooth} color={ink} fill={o.f === fill ? paint(seed, fill, night) : o.f} w={o.ww ?? w} step={36} />
   );
   // heure affichée : par défaut l'horloge avance doucement
   const h = hour ?? 4 + t / 3000;
@@ -208,6 +226,13 @@ export const Decor: React.FC<{t: number; ink?: string; fill?: string; night?: bo
   const drift = (t * 0.35) % 340;
   return (
     <g>
+      {PAINT.on ? (
+        <g>
+          <rect x={-600} y={-600} width={3200} height={G + 612} fill={paint('mur', fill, night)} />
+          <rect x={-600} y={G + 12} width={3200} height={900} fill={paint('sol', fill, night)} />
+          <rect x={640} y={250} width={250} height={220} fill={paint('vitre', fill, night)} />
+        </g>
+      ) : null}
       {/* nuages qui passent derrière la fenêtre (ou la lune et les étoiles la nuit) */}
       <defs><clipPath id="winclip"><rect x={644} y={254} width={242} height={212} /></clipPath></defs>
       <g clipPath="url(#winclip)">
@@ -244,11 +269,11 @@ export const Decor: React.FC<{t: number; ink?: string; fill?: string; night?: bo
       {L(ellipse(1600, 452, 24, 24, 18), 'ballon', {closed: true, smooth: true, f: fill})}
       {L([[1650, 476], [1660, 430], [1690, 430], [1700, 476]], 'coupe', {closed: true, f: fill})}
       {/* tapis */}
-      {L(ellipse(820, G + 14, 240, 18, 36), 'tapis', {closed: true, smooth: true, ww: w * 0.6})}
+      {L(ellipse(820, G + 14, 240, 18, 36), 'tapis', {closed: true, smooth: true, ww: w * 0.6, f: fill})}
       {/* plante */}
       {L([[1810, G + 10], [1800, 840], [1870, 840], [1860, G + 10]], 'pot', {closed: true, f: fill})}
       {[[-30, -110], [0, -150], [30, -105], [-50, -70], [50, -70]].map(([dx, dy], i) => (
-        <Ink key={i} pts={[[1835, 840], [1835 + dx * 0.5 + Math.sin(t / 40 + i) * 3, 840 + dy * 0.6], [1835 + dx, 840 + dy]]} smooth seed={`dc.f${i}`} color={ink} w={w * 0.8} step={20} />
+        <Ink key={i} pts={[[1835, 840], [1835 + dx * 0.5 + Math.sin(t / 40 + i) * 3, 840 + dy * 0.6], [1835 + dx, 840 + dy]]} smooth seed={`dc.f${i}`} color={PAINT.on && !night ? PAL.feuille : ink} w={w * 0.8} step={20} />
       ))}
     </g>
   );
@@ -269,12 +294,12 @@ export const CatWalk: React.FC<{x: number; y: number; k?: number; f?: 1 | -1; ph
         {leg(-38, 0.5, 'cw.l1')}
         {leg(34, 0, 'cw.l2')}
         <Ink pts={[[-58, -60 - bob], [-96, -90], [-92 + Math.sin(t / 8) * 10, -140]]} smooth seed="cw.tail" color={ink} w={w} step={16} />
-        <Ink pts={ellipse(0, -62 - bob, 64, 30, 28)} closed smooth seed="cw.body" color={ink} fill={fill} w={w} step={24} />
+        <Ink pts={ellipse(0, -62 - bob, 64, 30, 28)} closed smooth seed="cw.body" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={24} />
         {leg(-26, 0, 'cw.l3')}
         {leg(44, 0.5, 'cw.l4')}
-        <Ink pts={ellipse(70, -98 - bob, 34, 30, 22)} closed smooth seed="cw.head" color={ink} fill={fill} w={w} step={18} />
-        <Ink pts={[[50, -118 - bob], [54, -150 - bob], [72, -126 - bob]]} closed seed="cw.e1" color={ink} fill={fill} w={w} step={16} />
-        <Ink pts={[[80, -126 - bob], [98, -148 - bob], [100, -114 - bob]]} closed seed="cw.e2" color={ink} fill={fill} w={w} step={16} />
+        <Ink pts={ellipse(70, -98 - bob, 34, 30, 22)} closed smooth seed="cw.head" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={18} />
+        <Ink pts={[[50, -118 - bob], [54, -150 - bob], [72, -126 - bob]]} closed seed="cw.e1" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={16} />
+        <Ink pts={[[80, -126 - bob], [98, -148 - bob], [100, -114 - bob]]} closed seed="cw.e2" color={ink} fill={paint('chat', fill, ink !== C.ink)} w={w} step={16} />
         {eyes === 'glow' ? <ellipse cx={86} cy={-100 - bob} rx={8} ry={10} fill="#FFF6C8" /> : <ellipse cx={88} cy={-100 - bob} rx={5} ry={6} fill={ink} />}
         {sock ? <At x={104} y={-82 - bob} r={80} k={0.7}><Sock seed="cw.sock" ink={ink} red /></At> : null}
       </g>

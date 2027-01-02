@@ -138,6 +138,7 @@ const OpenWithTitle: React.FC<SP> = (p) => (
   <>
     <Open {...p} />
     <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{position: 'absolute', inset: 0}}>
+      {p.t >= S(2.9) ? <rect x={1080 - 260} y={70} width={520} height={170} rx={24} fill={C.paper} stroke={C.ink} strokeWidth={LW} opacity={Math.min(1, (p.t - S(2.9)) / 6)} /> : null}
       <Punch text="RANGÉE" x={1080} y={190} size={130} t={p.t} at={S(2.9)} color={C.red} line={C.ink} seed="ul.rangee" />
     </svg>
   </>
