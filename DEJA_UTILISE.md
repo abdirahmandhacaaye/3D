@@ -36,6 +36,7 @@ pigeons, chat orange, croissant, sucette, mégaphone, couronne.
 
 
 ## Vidéo Stickman n°1 (02/01/2027) : « Pourquoi ta chambre n'est jamais rangée » (2 min 49, 16:9)
+- Publiée sur YouTube le 02/01/2027 : https://youtu.be/Nltw2m51N2U (version animée en couleur, 1 min 49, musique Pixel Peeker Polka).
 - Héros : Momo (bonhomme bâton), Maman (chapeau melon rouge), Pixel le chat.
 - Lieu : la chambre (lit, placard, chaise, bureau, lampe, panier à linge, fenêtre). Nuit à 3:00.
 - Gags : la chaise à vêtements « pas sales, pas propres », le placard magique / BADABOUM, le graphique du désordre
