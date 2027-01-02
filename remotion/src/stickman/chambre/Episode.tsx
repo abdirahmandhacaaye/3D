@@ -369,12 +369,18 @@ const Versus: React.FC<SP> = ({t}) => {
   return (
     <AbsoluteFill>
       <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{position: 'absolute', inset: 0}}>
-        <At x={-10} y={190} k={0.5}><RoomSet t={t} /></At>
-        <At x={-10} y={190} k={0.5}><Actor t={t} pl={{x: 820, gest: [[0, 'hips'], [3, 'cheer']], face: () => FACE.joy, hop: [[3, 20], [3.6, 20]]}} /></At>
+        <defs>
+          <clipPath id="vsL"><rect x={0} y={0} width={split} height={1080} /></clipPath>
+          <clipPath id="vsR"><rect x={split} y={0} width={1920} height={1080} /></clipPath>
+        </defs>
+        <g clipPath="url(#vsL)"><At x={-10} y={190} k={0.5}><RoomSet t={t} /></At>
+        <At x={-10} y={190} k={0.5}><Actor t={t} pl={{x: 820, gest: [[0, 'hips'], [3, 'cheer']], face: () => FACE.joy, hop: [[3, 20], [3.6, 20]]}} /></At></g>
+        <g clipPath="url(#vsR)">
         <rect x={split} y={0} width={1920} height={1080} fill={NIGHT} />
         <g transform={`translate(${split - 960} 0)`}>
           <At x={950} y={190} k={0.5}><RoomSet t={t} mess={1} night /></At>
           <At x={950} y={190} k={0.5}><Cat x={300 + Math.sin(t / 20) * 200} y={G} k={0.8} t={t} eyes="glow" ink={NIGHT_INK} fill={NIGHT} /></At>
+        </g>
         </g>
         <Ink pts={[[split, 40], [split, 1040]]} seed="vs" w={LW * 1.2} step={40} />
         <Punch text="JOUR" x={480} y={170} size={130} t={t} at={S(0.3)} />
