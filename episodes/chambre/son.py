@@ -1,5 +1,5 @@
 # Son de l'épisode 1 (3 min) : pistes séparées voix / bruitages / musique, calées sur ep.json.
-import json, subprocess, numpy as np
+import json, subprocess, sys, numpy as np
 from scipy.signal import lfilter
 SR = 44100
 EP = json.load(open('../../remotion/src/stickman/chambre/ep.json'))
@@ -13,7 +13,7 @@ def put(buf, x, at):
     i = int(at * SR); x = x[:max(0, N - i)]; buf[i:i + len(x)] += x
 vo, fx, mu = np.zeros(N), np.zeros(N), np.zeros(N)
 for v in EP['voices']:
-    x = load(f"voix/{v['file']}.mp3"); put(vo, x / np.abs(x).max() * 0.9, st[v['beat']] + v['at'])
+    x = load(f"voix_serree/{v['file']}.mp3"); put(vo, x / np.abs(x).max() * 0.9, st[v['beat']] + v['at'])
 cache = {}
 for s in EP['sfx']:
     if s['name'] not in cache:
@@ -22,7 +22,7 @@ for s in EP['sfx']:
 # vent léger tout du long, sauf pendant la tension
 t = np.arange(N) / SR
 # musique drôle en boucle, coupée pendant la tension (face-à-face -> BAN), reprise après
-m = load('musique/Monkeys_Spinning_Monkeys.mp3')
+m = load('musique/' + (sys.argv[1] if len(sys.argv) > 1 else 'Pixel_Peeker_Polka_-_faster') + '.mp3')
 m = np.tile(m, N // len(m) + 1)[:N]
 env = np.ones(N)
 for a, b in [(st['night'], st['coupable'] + 0.8)]:

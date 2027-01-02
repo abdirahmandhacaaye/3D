@@ -3,91 +3,91 @@
  "beats": [
   {
    "id": "open",
-   "sec": 7
+   "sec": 4.3
   },
   {
    "id": "dots",
-   "sec": 3
+   "sec": 1.8
   },
   {
    "id": "chaos",
-   "sec": 4
+   "sec": 2.2
   },
   {
    "id": "title",
-   "sec": 8
+   "sec": 3.6
   },
   {
    "id": "n1",
-   "sec": 4
+   "sec": 2.8
   },
   {
    "id": "chair",
-   "sec": 10
+   "sec": 7.2
   },
   {
    "id": "pile",
-   "sec": 12
+   "sec": 8.4
   },
   {
    "id": "n2",
-   "sec": 4
+   "sec": 3.2
   },
   {
    "id": "maman",
-   "sec": 10
+   "sec": 8.2
   },
   {
    "id": "placard",
-   "sec": 12
+   "sec": 8.2
   },
   {
    "id": "n3",
-   "sec": 4
+   "sec": 2.8
   },
   {
    "id": "graph",
-   "sec": 14
+   "sec": 12.2
   },
   {
    "id": "fall",
-   "sec": 6
+   "sec": 4.2
   },
   {
    "id": "versus",
-   "sec": 12
+   "sec": 5.8
   },
   {
    "id": "camera",
-   "sec": 6
+   "sec": 3.3
   },
   {
    "id": "night",
-   "sec": 5
+   "sec": 2.6
   },
   {
    "id": "eyes",
-   "sec": 5
+   "sec": 2.9
   },
   {
    "id": "cat",
-   "sec": 12
+   "sec": 6.2
   },
   {
    "id": "coupable",
-   "sec": 10
+   "sec": 5.2
   },
   {
    "id": "lesson",
-   "sec": 10
+   "sec": 6.5
   },
   {
    "id": "outro",
-   "sec": 8
+   "sec": 5.3
   },
   {
    "id": "loop",
-   "sec": 3
+   "sec": 2.0
   }
  ],
  "voices": [
@@ -96,267 +96,315 @@
    "at": 0.2,
    "file": "l01",
    "text": "Voici Momo. Momo vient de ranger sa chambre.",
-   "dur": 3.08
+   "dur": 2.9
   },
   {
    "beat": "dots",
    "at": 0.2,
    "file": "l02",
    "text": "Cinq minutes plus tard…",
-   "dur": 1.41
+   "dur": 1.28
   },
   {
    "beat": "chaos",
    "at": 0.3,
    "file": "l03",
    "text": "… voilà.",
-   "dur": 0.76
+   "dur": 0.55
   },
   {
    "beat": "title",
    "at": 0.3,
    "file": "l04",
    "text": "Pourquoi ? Aujourd'hui, on enquête.",
-   "dur": 2.51
+   "dur": 2.25
   },
   {
    "beat": "n1",
    "at": 0.3,
    "file": "l05",
    "text": "Problème numéro un : la chaise.",
-   "dur": 2.43
+   "dur": 2.22
   },
   {
    "beat": "chair",
    "at": 0.3,
    "file": "l06",
    "text": "Tout le monde a une chaise. Personne ne s'est jamais assis dessus.",
-   "dur": 3.71
+   "dur": 3.45
   },
   {
    "beat": "pile",
    "at": 0.3,
    "file": "l07",
    "text": "Elle n'est pas là pour s'asseoir. Elle est là pour stocker les vêtements « pas sales, pas propres ».",
-   "dur": 4.6
+   "dur": 4.44
   },
   {
    "beat": "n2",
    "at": 0.3,
    "file": "l08",
    "text": "Problème numéro deux : le placard magique.",
-   "dur": 3.0
+   "dur": 2.74
   },
   {
    "beat": "maman",
-   "at": 0.5,
+   "at": 0.4,
    "file": "l09",
    "text": "Quand Maman dit « range ta chambre », Momo range… dans le placard.",
-   "dur": 4.52
+   "dur": 4.31
   },
   {
    "beat": "placard",
    "at": 0.3,
    "file": "l10",
    "text": "Le placard ne ferme plus. Mais de l'extérieur, c'est parfait.",
-   "dur": 3.97
+   "dur": 3.74
   },
   {
    "beat": "n3",
    "at": 0.3,
    "file": "l11",
    "text": "Problème numéro trois : le graphique.",
-   "dur": 2.51
+   "dur": 2.32
   },
   {
    "beat": "graph",
    "at": 0.3,
    "file": "l12",
    "text": "Voici le niveau de désordre d'une chambre pendant une semaine.",
-   "dur": 3.47
+   "dur": 3.4
   },
   {
    "beat": "graph",
-   "at": 4.6,
+   "at": 4.0,
    "file": "l13",
    "text": "Lundi : propre. Mardi : ça va. Mercredi : une chaussette. Jeudi : on ne voit plus le sol.",
-   "dur": 8.12
+   "dur": 7.37
   },
   {
    "beat": "fall",
    "at": 0.3,
    "file": "l14",
    "text": "Vendredi : Maman arrive.",
-   "dur": 2.19
+   "dur": 1.96
   },
   {
    "beat": "versus",
-   "at": 0.5,
+   "at": 0.4,
    "file": "l15",
    "text": "Mais même en rangeant tous les jours… la chambre se dérange quand même. La nuit.",
-   "dur": 5.25
+   "dur": 4.78
   },
   {
    "beat": "camera",
    "at": 0.3,
    "file": "l16",
    "text": "Alors Momo installe une caméra.",
-   "dur": 2.12
+   "dur": 2.01
   },
   {
    "beat": "night",
    "at": 0.3,
    "file": "l17",
    "text": "Trois heures du matin.",
-   "dur": 1.41
+   "dur": 1.12
   },
   {
    "beat": "eyes",
    "at": 0.3,
    "file": "l18",
    "text": "Quelque chose bouge.",
-   "dur": 1.65
+   "dur": 1.33
   },
   {
    "beat": "coupable",
    "at": 0.5,
    "file": "l19",
    "text": "Le coupable… c'était le chat. Depuis le début.",
-   "dur": 3.47
+   "dur": 3.32
   },
   {
    "beat": "lesson",
    "at": 0.3,
    "file": "l20",
    "text": "Momo a appris une chose : ranger, ça ne sert à rien… si le chat ne range pas aussi.",
-   "dur": 5.56
+   "dur": 5.38
   },
   {
    "beat": "outro",
    "at": 0.3,
    "file": "l21",
    "text": "Et toi : chambre rangée ou chambre chaos ? Dis-le en commentaire.",
-   "dur": 4.28
+   "dur": 4.1
   }
  ],
  "sfx": [
   {
    "beat": "open",
-   "at": 3.0,
+   "at": 0.3,
+   "name": "pas",
+   "g": 0.5
+  },
+  {
+   "beat": "open",
+   "at": 2.6,
    "name": "ting",
    "g": 0.8
   },
   {
    "beat": "dots",
-   "at": 0.4,
+   "at": 0.3,
    "name": "pop",
    "g": 0.5
   },
   {
    "beat": "dots",
-   "at": 1.0,
+   "at": 0.8,
    "name": "pop",
    "g": 0.5
   },
   {
    "beat": "dots",
-   "at": 1.6,
+   "at": 1.3,
    "name": "pop",
    "g": 0.5
   },
   {
    "beat": "chaos",
-   "at": 0.3,
+   "at": 0.15,
    "name": "boum",
    "g": 1
   },
   {
    "beat": "title",
-   "at": 0.2,
+   "at": 0.1,
+   "name": "whoosh",
+   "g": 0.6
+  },
+  {
+   "beat": "title",
+   "at": 0.4,
    "name": "feutre",
-   "g": 0.7
+   "g": 0.6
   },
   {
    "beat": "title",
    "at": 1.2,
    "name": "feutre",
-   "g": 0.7
+   "g": 0.6
+  },
+  {
+   "beat": "title",
+   "at": 1.0,
+   "name": "pas",
+   "g": 0.5
   },
   {
    "beat": "n1",
-   "at": 0.2,
+   "at": 0.1,
+   "name": "whoosh",
+   "g": 0.6
+  },
+  {
+   "beat": "n1",
+   "at": 0.3,
    "name": "feutre",
-   "g": 0.7
+   "g": 0.6
   },
   {
    "beat": "chair",
-   "at": 3.6,
+   "at": 3.9,
    "name": "pop",
    "g": 0.6
   },
   {
    "beat": "chair",
-   "at": 5.4,
+   "at": 5.2,
    "name": "pop",
    "g": 0.6
   },
   {
    "beat": "chair",
-   "at": 7.2,
+   "at": 6.4,
    "name": "pop",
    "g": 0.6
   },
   {
    "beat": "pile",
-   "at": 1.0,
+   "at": 0.4,
    "name": "pas",
    "g": 0.6
   },
   {
    "beat": "pile",
-   "at": 5.0,
+   "at": 3.6,
    "name": "tissu",
    "g": 0.8
   },
   {
    "beat": "pile",
-   "at": 6.4,
+   "at": 4.6,
    "name": "tissu",
    "g": 0.7
   },
   {
    "beat": "pile",
-   "at": 7.6,
+   "at": 5.4,
    "name": "tissu",
    "g": 0.7
   },
   {
    "beat": "pile",
-   "at": 8.8,
+   "at": 6.2,
    "name": "tissu",
    "g": 0.7
   },
   {
    "beat": "pile",
-   "at": 10.0,
+   "at": 7.0,
+   "name": "tissu",
+   "g": 0.7
+  },
+  {
+   "beat": "pile",
+   "at": 8.2,
    "name": "boing",
    "g": 0.8
   },
   {
    "beat": "n2",
-   "at": 0.2,
+   "at": 0.1,
+   "name": "whoosh",
+   "g": 0.6
+  },
+  {
+   "beat": "n2",
+   "at": 0.3,
    "name": "feutre",
-   "g": 0.7
+   "g": 0.6
   },
   {
    "beat": "maman",
-   "at": 0.5,
+   "at": 0.2,
+   "name": "pas",
+   "g": 0.6
+  },
+  {
+   "beat": "maman",
+   "at": 1.0,
    "name": "pop",
    "g": 0.7
   },
   {
    "beat": "maman",
-   "at": 5.0,
+   "at": 4.6,
+   "name": "whoosh",
+   "g": 0.6
+  },
+  {
+   "beat": "maman",
+   "at": 5.3,
    "name": "whoosh",
    "g": 0.6
   },
@@ -368,164 +416,194 @@
   },
   {
    "beat": "maman",
-   "at": 7.0,
+   "at": 6.7,
    "name": "whoosh",
    "g": 0.6
   },
   {
    "beat": "maman",
-   "at": 8.2,
+   "at": 7.6,
    "name": "porte",
    "g": 0.9
   },
   {
    "beat": "placard",
-   "at": 0.5,
+   "at": 0.3,
    "name": "grince",
    "g": 0.8
   },
   {
    "beat": "placard",
-   "at": 6.0,
+   "at": 4.6,
    "name": "pas",
    "g": 0.6
   },
   {
    "beat": "placard",
-   "at": 8.0,
+   "at": 6.5,
    "name": "avalanche",
    "g": 1
   },
   {
    "beat": "n3",
-   "at": 0.2,
-   "name": "feutre",
-   "g": 0.7
+   "at": 0.1,
+   "name": "whoosh",
+   "g": 0.6
   },
   {
-   "beat": "graph",
-   "at": 0.5,
+   "beat": "n3",
+   "at": 0.3,
    "name": "feutre",
    "g": 0.6
   },
   {
    "beat": "graph",
-   "at": 5.0,
+   "at": 0.3,
+   "name": "feutre",
+   "g": 0.6
+  },
+  {
+   "beat": "graph",
+   "at": 4.2,
+   "name": "pas",
+   "g": 0.4
+  },
+  {
+   "beat": "graph",
+   "at": 6.2,
    "name": "pop",
    "g": 0.5
   },
   {
    "beat": "graph",
-   "at": 7.0,
+   "at": 8.2,
    "name": "pop",
    "g": 0.5
   },
   {
    "beat": "graph",
-   "at": 9.0,
-   "name": "pop",
-   "g": 0.5
-  },
-  {
-   "beat": "graph",
-   "at": 11.0,
+   "at": 10.2,
    "name": "pop",
    "g": 0.5
   },
   {
    "beat": "fall",
-   "at": 2.6,
+   "at": 2.4,
    "name": "chute",
    "g": 1
   },
   {
    "beat": "fall",
-   "at": 4.0,
+   "at": 3.3,
    "name": "boum",
    "g": 0.9
   },
   {
    "beat": "versus",
-   "at": 0.4,
+   "at": 0.2,
    "name": "whoosh",
    "g": 0.7
   },
   {
    "beat": "camera",
-   "at": 1.2,
+   "at": 0.2,
+   "name": "pas",
+   "g": 0.5
+  },
+  {
+   "beat": "camera",
+   "at": 2.0,
    "name": "bip",
    "g": 0.8
   },
   {
    "beat": "night",
-   "at": 0.2,
+   "at": 0.1,
    "name": "horloge",
    "g": 0.6
   },
   {
    "beat": "eyes",
-   "at": 1.2,
+   "at": 1.0,
    "name": "suspense",
    "g": 0.9
   },
   {
    "beat": "cat",
-   "at": 0.4,
+   "at": 0.23,
    "name": "miaou",
    "g": 1
   },
   {
    "beat": "cat",
-   "at": 3.0,
+   "at": 1.92,
    "name": "tissu",
    "g": 0.7
   },
   {
    "beat": "cat",
-   "at": 5.2,
+   "at": 3.0,
+   "name": "boing",
+   "g": 0.5
+  },
+  {
+   "beat": "cat",
+   "at": 3.54,
    "name": "livre",
    "g": 0.9
   },
   {
    "beat": "cat",
-   "at": 8.0,
+   "at": 5.23,
    "name": "avalanche",
    "g": 0.8
   },
   {
    "beat": "coupable",
-   "at": 0.8,
+   "at": 0.5,
    "name": "boum",
    "g": 0.8
   },
   {
    "beat": "coupable",
-   "at": 4.5,
+   "at": 3.9,
    "name": "miaou",
    "g": 0.7
   },
   {
    "beat": "lesson",
-   "at": 6.0,
+   "at": 0.5,
+   "name": "pas",
+   "g": 0.5
+  },
+  {
+   "beat": "lesson",
+   "at": 5.2,
    "name": "ting",
    "g": 0.7
   },
   {
    "beat": "outro",
-   "at": 4.8,
+   "at": 0.2,
+   "name": "whoosh",
+   "g": 0.6
+  },
+  {
+   "beat": "outro",
+   "at": 3.4,
    "name": "ting",
    "g": 0.8
   },
   {
-   "beat": "outro",
-   "at": 7.2,
+   "beat": "loop",
+   "at": 0.2,
    "name": "whoosh",
    "g": 0.6
   }
  ],
  "abonne": [
-  3.5,
-  88,
-  158
+  3.0,
+  54.4,
+  102.9
  ]
 }
