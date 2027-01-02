@@ -34,3 +34,10 @@ pigeons, chat orange, croissant, sucette, mégaphone, couronne.
 « Dans ma ville… », « Tout le monde… sauf moi », « Jusqu'au jour où… », « Moi, je charbonne »,
 « Pas moi », « Chut », « Pardon… », « Laissez-le dormir », « DEBOUT ! », « Abonne-toi ».
 
+
+## Vidéo Stickman n°1 (02/01/2027) : « Pourquoi ta chambre n'est jamais rangée » (2 min 49, 16:9)
+- Héros : Momo (bonhomme bâton), Maman (chapeau melon rouge), Pixel le chat.
+- Lieu : la chambre (lit, placard, chaise, bureau, lampe, panier à linge, fenêtre). Nuit à 3:00.
+- Gags : la chaise à vêtements « pas sales, pas propres », le placard magique / BADABOUM, le graphique du désordre
+  de la semaine (chute quand Maman arrive), JOUR contre NUIT, la caméra, le chat coupable.
+- Question de fin : « chambre rangée ou chambre chaos ? » Musique : Monkeys Spinning Monkeys (Kevin MacLeod).
